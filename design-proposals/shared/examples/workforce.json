@@ -1,0 +1,851 @@
+{
+  "company": "Aster Labs · Workforce analytics",
+  "note": "Fictional people and compensation; synthetic data only.",
+  "employees": [
+    {
+      "employee_id": "EMP008",
+      "joined": "2024-01-25",
+      "department": "Sales",
+      "salary": 62000,
+      "experience_years": 9,
+      "engagement_percent": 68,
+      "active": true,
+      "location": {
+        "city": "Bengaluru"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP063",
+      "joined": "2024-07-08",
+      "department": "Sales",
+      "salary": "90,500",
+      "experience_years": "12",
+      "engagement_percent": "88",
+      "active": "false",
+      "location": {
+        "city": "Pune"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP062",
+      "joined": "2024-07-05",
+      "department": " Sales ",
+      "salary": 84000,
+      "experience_years": 11,
+      "engagement_percent": 87,
+      "active": true,
+      "location": {
+        "city": "Bengaluru"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP061",
+      "joined": "2024-07-02",
+      "department": "engineering",
+      "salary": 77500,
+      "experience_years": 10,
+      "engagement_percent": 86,
+      "active": true,
+      "location": {
+        "city": "Delhi"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP060",
+      "joined": "2024-06-29",
+      "department": "Engineering",
+      "salary": 71000,
+      "experience_years": 9,
+      "engagement_percent": 85,
+      "active": true,
+      "location": {
+        "city": "Pune"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP059",
+      "joined": "2024-06-26",
+      "department": "Operations",
+      "salary": 64500,
+      "experience_years": 8,
+      "engagement_percent": 84,
+      "active": true,
+      "location": {
+        "city": "Bengaluru"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP058",
+      "joined": "2024-06-23",
+      "department": "Sales",
+      "salary": 58000,
+      "experience_years": 7,
+      "engagement_percent": 83,
+      "active": true,
+      "location": {
+        "city": "Delhi"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP057",
+      "joined": "2024-06-20",
+      "department": " Sales ",
+      "salary": 51500,
+      "experience_years": 6,
+      "engagement_percent": 82,
+      "active": true,
+      "location": {
+        "city": "Pune"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP056",
+      "joined": "2024-06-17",
+      "department": "engineering",
+      "salary": "45000",
+      "experience_years": "5",
+      "engagement_percent": "81",
+      "active": true,
+      "location": {
+        "city": "Bengaluru"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP055",
+      "joined": "2024-06-14",
+      "department": "Engineering",
+      "salary": 90500,
+      "experience_years": 4,
+      "engagement_percent": 80,
+      "active": true,
+      "location": {
+        "city": "Delhi"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP054",
+      "joined": "2024-06-11",
+      "department": "Operations",
+      "salary": "84,000",
+      "experience_years": "3",
+      "engagement_percent": "79",
+      "active": "false",
+      "location": {
+        "city": "Pune"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP053",
+      "joined": "2024-06-08",
+      "department": "Sales",
+      "salary": 77500,
+      "experience_years": 2,
+      "engagement_percent": 78,
+      "active": true,
+      "location": {
+        "city": "Bengaluru"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP052",
+      "joined": "2024-06-05",
+      "department": " Sales ",
+      "salary": 71000,
+      "experience_years": 1,
+      "engagement_percent": 77,
+      "active": true,
+      "location": {
+        "city": "Delhi"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP051",
+      "joined": "2024-06-02",
+      "department": "engineering",
+      "salary": null,
+      "experience_years": null,
+      "engagement_percent": null,
+      "active": true,
+      "location": {
+        "city": "Pune"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP050",
+      "joined": "2024-05-30",
+      "department": "Engineering",
+      "salary": 58000,
+      "experience_years": 12,
+      "engagement_percent": 75,
+      "active": true,
+      "location": {
+        "city": "Bengaluru"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP049",
+      "joined": "2024-05-27",
+      "department": "Operations",
+      "salary": "51500",
+      "experience_years": "11",
+      "engagement_percent": "74",
+      "active": true,
+      "location": {
+        "city": "Delhi"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP048",
+      "joined": "2024-05-24",
+      "department": "Sales",
+      "salary": 45000,
+      "experience_years": 10,
+      "engagement_percent": 73,
+      "active": true,
+      "location": {
+        "city": "Pune"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP047",
+      "joined": "2024-05-21",
+      "department": "",
+      "salary": 90500,
+      "experience_years": 9,
+      "engagement_percent": 72,
+      "active": true,
+      "location": {
+        "city": "Bengaluru"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP046",
+      "joined": "2024-05-18",
+      "department": "engineering",
+      "salary": 84000,
+      "experience_years": 8,
+      "engagement_percent": 71,
+      "active": true,
+      "location": {
+        "city": "Delhi"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP045",
+      "joined": "2024-05-15",
+      "department": "Engineering",
+      "salary": "77,500",
+      "experience_years": "7",
+      "engagement_percent": "70",
+      "active": "false",
+      "location": {
+        "city": "Pune"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP044",
+      "joined": "2024-05-12",
+      "department": "Operations",
+      "salary": 71000,
+      "experience_years": 6,
+      "engagement_percent": 69,
+      "active": true,
+      "location": {
+        "city": "Bengaluru"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP043",
+      "joined": "2024-05-09",
+      "department": "Sales",
+      "salary": 64500,
+      "experience_years": 5,
+      "engagement_percent": 68,
+      "active": true,
+      "location": {
+        "city": "Delhi"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP042",
+      "joined": "2024-05-06",
+      "department": " Sales ",
+      "salary": "58000",
+      "experience_years": "4",
+      "engagement_percent": 340,
+      "active": true,
+      "location": {
+        "city": "Pune"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP041",
+      "joined": "2024-05-03",
+      "department": "engineering",
+      "salary": 51500,
+      "experience_years": 3,
+      "engagement_percent": 66,
+      "active": true,
+      "location": {
+        "city": "Bengaluru"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP040",
+      "joined": "2024-04-30",
+      "department": "Engineering",
+      "salary": 45000,
+      "experience_years": 2,
+      "engagement_percent": 65,
+      "active": true,
+      "location": {
+        "city": "Delhi"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP039",
+      "joined": "2024-04-27",
+      "department": "Operations",
+      "salary": 90500,
+      "experience_years": 1,
+      "engagement_percent": 64,
+      "active": true,
+      "location": {
+        "city": "Pune"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP038",
+      "joined": "2024-04-24",
+      "department": "Sales",
+      "salary": 84000,
+      "experience_years": 13,
+      "engagement_percent": 63,
+      "active": true,
+      "location": {
+        "city": "Bengaluru"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP037",
+      "joined": "2024-04-21",
+      "department": " Sales ",
+      "salary": 77500,
+      "experience_years": 12,
+      "engagement_percent": 62,
+      "active": true,
+      "location": {
+        "city": "Delhi"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP036",
+      "joined": "2024-04-18",
+      "department": "engineering",
+      "salary": "71,000",
+      "experience_years": "11",
+      "engagement_percent": "61",
+      "active": "false",
+      "location": {
+        "city": "Pune"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP035",
+      "joined": "2024-04-15",
+      "department": "Engineering",
+      "salary": "64500",
+      "experience_years": "10",
+      "engagement_percent": "60",
+      "active": true,
+      "location": {
+        "city": "Bengaluru"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP034",
+      "joined": "2024-04-12",
+      "department": "Operations",
+      "salary": null,
+      "experience_years": null,
+      "engagement_percent": null,
+      "active": true,
+      "location": {
+        "city": "Delhi"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP033",
+      "joined": "2024-04-09",
+      "department": "Sales",
+      "salary": 51500,
+      "experience_years": 8,
+      "engagement_percent": 93,
+      "active": true,
+      "location": {
+        "city": "Pune"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP032",
+      "joined": "2024-04-06",
+      "department": " Sales ",
+      "salary": 45000,
+      "experience_years": 7,
+      "engagement_percent": 92,
+      "active": true,
+      "location": {
+        "city": "Bengaluru"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP031",
+      "joined": "2024-04-03",
+      "department": "engineering",
+      "salary": 90500,
+      "experience_years": 6,
+      "engagement_percent": 91,
+      "active": true,
+      "location": {
+        "city": "Delhi"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP030",
+      "joined": "2024-03-31",
+      "department": "Engineering",
+      "salary": 84000,
+      "experience_years": 5,
+      "engagement_percent": 90,
+      "active": true,
+      "location": {
+        "city": "Pune"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP029",
+      "joined": "03/04/24",
+      "department": "Operations",
+      "salary": 77500,
+      "experience_years": 4,
+      "engagement_percent": 89,
+      "active": true,
+      "location": {
+        "city": "Bengaluru"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP028",
+      "joined": "2024-03-25",
+      "department": "Sales",
+      "salary": "71000",
+      "experience_years": "3",
+      "engagement_percent": "88",
+      "active": true,
+      "location": {
+        "city": "Delhi"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP027",
+      "joined": "2024-03-22",
+      "department": " Sales ",
+      "salary": "64,500",
+      "experience_years": "2",
+      "engagement_percent": "87",
+      "active": "false",
+      "location": {
+        "city": "Pune"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP026",
+      "joined": "2024-03-19",
+      "department": "engineering",
+      "salary": 58000,
+      "experience_years": 1,
+      "engagement_percent": 86,
+      "active": true,
+      "location": {
+        "city": "Bengaluru"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP025",
+      "joined": "2024-03-16",
+      "department": "Engineering",
+      "salary": 51500,
+      "experience_years": 13,
+      "engagement_percent": 85,
+      "active": true,
+      "location": {
+        "city": "Delhi"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP024",
+      "joined": "2024-03-13",
+      "department": "Operations",
+      "salary": 45000,
+      "experience_years": 12,
+      "engagement_percent": 84,
+      "active": true,
+      "location": {
+        "city": "Pune"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP023",
+      "joined": "2024-03-10",
+      "department": "Sales",
+      "salary": 90500,
+      "experience_years": 11,
+      "engagement_percent": 83,
+      "active": true,
+      "location": {
+        "city": "Bengaluru"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP022",
+      "joined": "2024-03-07",
+      "department": " Sales ",
+      "salary": 84000,
+      "experience_years": 10,
+      "engagement_percent": 82,
+      "active": true,
+      "location": {
+        "city": "Delhi"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP021",
+      "joined": "2024-03-04",
+      "department": "engineering",
+      "salary": "77500",
+      "experience_years": "9",
+      "engagement_percent": "81",
+      "active": true,
+      "location": {
+        "city": "Pune"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP020",
+      "joined": "2024-03-01",
+      "department": "Engineering",
+      "salary": 71000,
+      "experience_years": 8,
+      "engagement_percent": 80,
+      "active": true,
+      "location": {
+        "city": "Bengaluru"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP019",
+      "joined": "2024-02-27",
+      "department": "Operations",
+      "salary": 64500,
+      "experience_years": 7,
+      "engagement_percent": 79,
+      "active": true,
+      "location": {
+        "city": "Delhi"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP018",
+      "joined": "2024-02-24",
+      "department": "Sales",
+      "salary": "58,000",
+      "experience_years": "6",
+      "engagement_percent": "78",
+      "active": "false",
+      "location": {
+        "city": "Pune"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP017",
+      "joined": "2024-02-21",
+      "department": " Sales ",
+      "salary": null,
+      "experience_years": null,
+      "engagement_percent": null,
+      "active": true,
+      "location": {
+        "city": "Bengaluru"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP016",
+      "joined": "2024-02-18",
+      "department": "engineering",
+      "salary": 45000,
+      "experience_years": 4,
+      "engagement_percent": 76,
+      "active": true,
+      "location": {
+        "city": "Delhi"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP015",
+      "joined": "2024-02-15",
+      "department": "Engineering",
+      "salary": 90500,
+      "experience_years": 3,
+      "engagement_percent": 75,
+      "active": true,
+      "location": {
+        "city": "Pune"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP014",
+      "joined": "2024-02-12",
+      "department": "Operations",
+      "salary": "84000",
+      "experience_years": "2",
+      "engagement_percent": "74",
+      "active": true,
+      "location": {
+        "city": "Bengaluru"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP013",
+      "joined": "2024-02-09",
+      "department": "Sales",
+      "salary": 77500,
+      "experience_years": 1,
+      "engagement_percent": 73,
+      "active": true,
+      "location": {
+        "city": "Delhi"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP012",
+      "joined": "2024-02-06",
+      "department": " Sales ",
+      "salary": 9800000,
+      "experience_years": 13,
+      "engagement_percent": 72,
+      "active": true,
+      "location": {
+        "city": "Pune"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP011",
+      "joined": "2024-02-03",
+      "department": "engineering",
+      "salary": 64500,
+      "experience_years": 12,
+      "engagement_percent": 71,
+      "active": true,
+      "location": {
+        "city": "Bengaluru"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP010",
+      "joined": "2024-01-31",
+      "department": "Engineering",
+      "salary": 58000,
+      "experience_years": 11,
+      "engagement_percent": 70,
+      "active": true,
+      "location": {
+        "city": "Delhi"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP009",
+      "joined": "2024-01-28",
+      "department": "Operations",
+      "salary": "51,500",
+      "experience_years": "10",
+      "engagement_percent": "69",
+      "active": "false",
+      "location": {
+        "city": "Pune"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP008",
+      "joined": "2024-01-25",
+      "department": "Sales",
+      "salary": 45000,
+      "experience_years": 9,
+      "engagement_percent": 68,
+      "active": true,
+      "location": {
+        "city": "Bengaluru"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP007",
+      "joined": "2024-01-22",
+      "department": " Sales ",
+      "salary": "90500",
+      "experience_years": "8",
+      "engagement_percent": "67",
+      "active": true,
+      "location": {
+        "city": "Delhi"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP006",
+      "joined": "2024-01-19",
+      "department": "engineering",
+      "salary": 84000,
+      "experience_years": 7,
+      "engagement_percent": 66,
+      "active": true,
+      "location": {
+        "city": "Pune"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP005",
+      "joined": "2024-01-16",
+      "department": "Engineering",
+      "salary": 77500,
+      "experience_years": 6,
+      "engagement_percent": 65,
+      "active": true,
+      "location": {
+        "city": "Bengaluru"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP004",
+      "joined": "2024-01-13",
+      "department": "Operations",
+      "salary": 71000,
+      "experience_years": 5,
+      "engagement_percent": 64,
+      "active": true,
+      "location": {
+        "city": "Delhi"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP003",
+      "joined": "2024-01-10",
+      "department": "Sales",
+      "salary": 64500,
+      "experience_years": 4,
+      "engagement_percent": 63,
+      "active": true,
+      "location": {
+        "city": "Pune"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP002",
+      "joined": "2024-01-07",
+      "department": " Sales ",
+      "salary": 58000,
+      "experience_years": 3,
+      "engagement_percent": 62,
+      "active": true,
+      "location": {
+        "city": "Bengaluru"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP001",
+      "joined": "2024-01-04",
+      "department": "engineering",
+      "salary": 51500,
+      "experience_years": 2,
+      "engagement_percent": 61,
+      "active": true,
+      "location": {
+        "city": "Delhi"
+      },
+      "currency": "INR"
+    },
+    {
+      "employee_id": "EMP000",
+      "joined": "2024-01-01",
+      "department": "Engineering",
+      "salary": "45,000",
+      "experience_years": "1",
+      "engagement_percent": "60",
+      "active": "false",
+      "location": {
+        "city": "Pune"
+      },
+      "currency": "INR"
+    }
+  ]
+}

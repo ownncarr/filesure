@@ -1,0 +1,974 @@
+[
+  {
+    "order_id": "ORD009",
+    "date": "2024-01-10",
+    "channel": "Partner",
+    "basket": {
+      "amount": "313",
+      "items": "3"
+    },
+    "shipping_cost": "60",
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD079",
+    "date": "2024-03-20",
+    "channel": "Partner",
+    "basket": {
+      "amount": 803,
+      "items": 3
+    },
+    "shipping_cost": 40,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD078",
+    "date": "2024-03-19",
+    "channel": " App ",
+    "basket": {
+      "amount": 796,
+      "items": 2
+    },
+    "shipping_cost": 30,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD077",
+    "date": "2024-03-18",
+    "channel": "App",
+    "basket": {
+      "amount": "789",
+      "items": "1"
+    },
+    "shipping_cost": "80",
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD076",
+    "date": "2024-03-17",
+    "channel": "web",
+    "basket": {
+      "amount": 782,
+      "items": 7
+    },
+    "shipping_cost": 70,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD075",
+    "date": "2024-03-16",
+    "channel": "Web",
+    "basket": {
+      "amount": 775,
+      "items": 6
+    },
+    "shipping_cost": 60,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD074",
+    "date": "2024-03-15",
+    "channel": "Partner",
+    "basket": {
+      "amount": 768,
+      "items": 5
+    },
+    "shipping_cost": 50,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD073",
+    "date": "2024-03-14",
+    "channel": " App ",
+    "basket": {
+      "amount": 761,
+      "items": 4
+    },
+    "shipping_cost": 40,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD072",
+    "date": "2024-03-13",
+    "channel": "App",
+    "basket": {
+      "amount": "754",
+      "items": "3"
+    },
+    "shipping_cost": "30",
+    "returned": true,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD071",
+    "date": "2024-03-12",
+    "channel": "web",
+    "basket": {
+      "amount": 747,
+      "items": 2
+    },
+    "shipping_cost": 80,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD070",
+    "date": "2024-03-11",
+    "channel": "Web",
+    "basket": {
+      "amount": "740",
+      "items": "1"
+    },
+    "shipping_cost": "70",
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD069",
+    "date": "2024-03-10",
+    "channel": "Partner",
+    "basket": {
+      "amount": 733,
+      "items": 7
+    },
+    "shipping_cost": 60,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD068",
+    "date": "2024-03-09",
+    "channel": " App ",
+    "basket": {
+      "amount": null,
+      "items": null
+    },
+    "shipping_cost": null,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD067",
+    "date": "2024-03-08",
+    "channel": "App",
+    "basket": {
+      "amount": 719,
+      "items": 5
+    },
+    "shipping_cost": 40,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD066",
+    "date": "2024-03-07",
+    "channel": "web",
+    "basket": {
+      "amount": 712,
+      "items": 4
+    },
+    "shipping_cost": 30,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD065",
+    "date": "2024-03-06",
+    "channel": "Web",
+    "basket": {
+      "amount": 705,
+      "items": 3
+    },
+    "shipping_cost": 80,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD064",
+    "date": "2024-03-05",
+    "channel": "Partner",
+    "basket": {
+      "amount": 698,
+      "items": 2
+    },
+    "shipping_cost": 70,
+    "returned": true,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD063",
+    "date": "2024-03-04",
+    "channel": " App ",
+    "basket": {
+      "amount": "691",
+      "items": "1"
+    },
+    "shipping_cost": "60",
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD062",
+    "date": "2024-03-03",
+    "channel": "App",
+    "basket": {
+      "amount": 684,
+      "items": 7
+    },
+    "shipping_cost": 50,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD061",
+    "date": "2024-03-02",
+    "channel": "web",
+    "basket": {
+      "amount": 677,
+      "items": 6
+    },
+    "shipping_cost": 40,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD060",
+    "date": "2024-03-01",
+    "channel": "Web",
+    "basket": {
+      "amount": 670,
+      "items": 5
+    },
+    "shipping_cost": 30,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD059",
+    "date": "2024-02-29",
+    "channel": "Partner",
+    "basket": {
+      "amount": 663,
+      "items": 4
+    },
+    "shipping_cost": 80,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD058",
+    "date": "2024-02-28",
+    "channel": " App ",
+    "basket": {
+      "amount": 656,
+      "items": 3
+    },
+    "shipping_cost": 70,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD057",
+    "date": "2024-02-27",
+    "channel": "App",
+    "basket": {
+      "amount": 649,
+      "items": 2
+    },
+    "shipping_cost": 60,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD056",
+    "date": "2024-02-26",
+    "channel": "web",
+    "basket": {
+      "amount": "642",
+      "items": "1"
+    },
+    "shipping_cost": "50",
+    "returned": true,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD055",
+    "date": "2024-02-25",
+    "channel": "Web",
+    "basket": {
+      "amount": 635,
+      "items": 7
+    },
+    "shipping_cost": 40,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD054",
+    "date": "2024-02-24",
+    "channel": "Partner",
+    "basket": {
+      "amount": "628",
+      "items": "6"
+    },
+    "shipping_cost": "30",
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD053",
+    "date": "2024-02-23",
+    "channel": " App ",
+    "basket": {
+      "amount": 621,
+      "items": 5
+    },
+    "shipping_cost": 80,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD052",
+    "date": "2024-02-22",
+    "channel": "App",
+    "basket": {
+      "amount": 614,
+      "items": 4
+    },
+    "shipping_cost": 70,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD051",
+    "date": "2024-02-21",
+    "channel": "web",
+    "basket": {
+      "amount": null,
+      "items": null
+    },
+    "shipping_cost": null,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD050",
+    "date": "2024-02-20",
+    "channel": "Web",
+    "basket": {
+      "amount": 600,
+      "items": 2
+    },
+    "shipping_cost": 50,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD049",
+    "date": "2024-02-19",
+    "channel": "Partner",
+    "basket": {
+      "amount": "593",
+      "items": "1"
+    },
+    "shipping_cost": "40",
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD048",
+    "date": "2024-02-18",
+    "channel": " App ",
+    "basket": {
+      "amount": 586,
+      "items": 7
+    },
+    "shipping_cost": 30,
+    "returned": true,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD047",
+    "date": "2024-02-17",
+    "channel": "App",
+    "basket": {
+      "amount": 579,
+      "items": 6
+    },
+    "shipping_cost": 80,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD046",
+    "date": "2024-02-16",
+    "channel": "web",
+    "basket": {
+      "amount": 572,
+      "items": 5
+    },
+    "shipping_cost": 70,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD045",
+    "date": "2024-02-15",
+    "channel": "Web",
+    "basket": {
+      "amount": "565",
+      "items": "4"
+    },
+    "shipping_cost": "60",
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD044",
+    "date": "2024-02-14",
+    "channel": "Partner",
+    "basket": {
+      "amount": 558,
+      "items": 3
+    },
+    "shipping_cost": 50,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD043",
+    "date": "2024-02-13",
+    "channel": " App ",
+    "basket": {
+      "amount": 551,
+      "items": 2
+    },
+    "shipping_cost": 40,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD042",
+    "date": "2024-02-12",
+    "channel": "App",
+    "basket": {
+      "amount": "544",
+      "items": "1"
+    },
+    "shipping_cost": "30",
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD041",
+    "date": "2024-02-11",
+    "channel": "web",
+    "basket": {
+      "amount": 537,
+      "items": 7
+    },
+    "shipping_cost": 80,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD040",
+    "date": "yesterday",
+    "channel": "Web",
+    "basket": {
+      "amount": 530,
+      "items": 6
+    },
+    "shipping_cost": 70,
+    "returned": true,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD039",
+    "date": "2024-02-09",
+    "channel": "Partner",
+    "basket": {
+      "amount": 523,
+      "items": 5
+    },
+    "shipping_cost": 60,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD038",
+    "date": "2024-02-08",
+    "channel": " App ",
+    "basket": {
+      "amount": 516,
+      "items": 4
+    },
+    "shipping_cost": 50,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD037",
+    "date": "2024-02-07",
+    "channel": "App",
+    "basket": {
+      "amount": 509,
+      "items": 3
+    },
+    "shipping_cost": 40,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD036",
+    "date": "2024-02-06",
+    "channel": "web",
+    "basket": {
+      "amount": "502",
+      "items": "2"
+    },
+    "shipping_cost": "30",
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD035",
+    "date": "2024-02-05",
+    "channel": "Web",
+    "basket": {
+      "amount": "495",
+      "items": "1"
+    },
+    "shipping_cost": "80",
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD034",
+    "date": "2024-02-04",
+    "channel": "Partner",
+    "basket": {
+      "amount": null,
+      "items": null
+    },
+    "shipping_cost": null,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD033",
+    "date": "2024-02-03",
+    "channel": " App ",
+    "basket": {
+      "amount": 481,
+      "items": 6
+    },
+    "shipping_cost": 60,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD032",
+    "date": "2024-02-02",
+    "channel": "App",
+    "basket": {
+      "amount": 474,
+      "items": 5
+    },
+    "shipping_cost": 50,
+    "returned": true,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD031",
+    "date": "2024-02-01",
+    "channel": "web",
+    "basket": {
+      "amount": 467,
+      "items": 4
+    },
+    "shipping_cost": 40,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD030",
+    "date": "2024-01-31",
+    "channel": "Web",
+    "basket": {
+      "amount": 460,
+      "items": 3
+    },
+    "shipping_cost": 30,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD029",
+    "date": "2024-01-30",
+    "channel": "Partner",
+    "basket": {
+      "amount": 453,
+      "items": 2
+    },
+    "shipping_cost": 80,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD028",
+    "date": "2024-01-29",
+    "channel": " App ",
+    "basket": {
+      "amount": "446",
+      "items": "1"
+    },
+    "shipping_cost": "70",
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD027",
+    "date": "2024-01-28",
+    "channel": "App",
+    "basket": {
+      "amount": "439",
+      "items": "7"
+    },
+    "shipping_cost": "60",
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD026",
+    "date": "2024-01-27",
+    "channel": "web",
+    "basket": {
+      "amount": 432,
+      "items": 6
+    },
+    "shipping_cost": 50,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD025",
+    "date": "2024-01-26",
+    "channel": "Web",
+    "basket": {
+      "amount": 425,
+      "items": 5
+    },
+    "shipping_cost": 40,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD024",
+    "date": "2024-01-25",
+    "channel": "Partner",
+    "basket": {
+      "amount": 418,
+      "items": 4
+    },
+    "shipping_cost": 30,
+    "returned": true,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD023",
+    "date": "2024-01-24",
+    "channel": " App ",
+    "basket": {
+      "amount": 411,
+      "items": 3
+    },
+    "shipping_cost": 80,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD022",
+    "date": "2024-01-23",
+    "channel": "App",
+    "basket": {
+      "amount": 404,
+      "items": 2
+    },
+    "shipping_cost": 70,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD021",
+    "date": "2024-01-22",
+    "channel": "web",
+    "basket": {
+      "amount": "397",
+      "items": "1"
+    },
+    "shipping_cost": "N/A",
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD020",
+    "date": "2024-01-21",
+    "channel": "Web",
+    "basket": {
+      "amount": 390,
+      "items": 7
+    },
+    "shipping_cost": 50,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD019",
+    "date": "2024-01-20",
+    "channel": "Partner",
+    "basket": {
+      "amount": 100000,
+      "items": 6
+    },
+    "shipping_cost": 40,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD018",
+    "date": "2024-01-19",
+    "channel": " App ",
+    "basket": {
+      "amount": "376",
+      "items": "5"
+    },
+    "shipping_cost": "30",
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD017",
+    "date": "2024-01-18",
+    "channel": "App",
+    "basket": {
+      "amount": null,
+      "items": null
+    },
+    "shipping_cost": null,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD016",
+    "date": "2024-01-17",
+    "channel": "web",
+    "basket": {
+      "amount": 362,
+      "items": 3
+    },
+    "shipping_cost": 70,
+    "returned": true,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD015",
+    "date": "2024-01-16",
+    "channel": "Web",
+    "basket": {
+      "amount": 355,
+      "items": 2
+    },
+    "shipping_cost": 60,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD014",
+    "date": "2024-01-15",
+    "channel": "Partner",
+    "basket": {
+      "amount": "348",
+      "items": "1"
+    },
+    "shipping_cost": "50",
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD013",
+    "date": "2024-01-14",
+    "channel": " App ",
+    "basket": {
+      "amount": 341,
+      "items": 7
+    },
+    "shipping_cost": 40,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD012",
+    "date": "2024-01-13",
+    "channel": "App",
+    "basket": {
+      "amount": 334,
+      "items": 6
+    },
+    "shipping_cost": 30,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD011",
+    "date": "2024-01-12",
+    "channel": "web",
+    "basket": {
+      "amount": 327,
+      "items": 5
+    },
+    "shipping_cost": 80,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD010",
+    "date": "2024-01-11",
+    "channel": "Web",
+    "basket": {
+      "amount": 320,
+      "items": 4
+    },
+    "shipping_cost": 70,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD009",
+    "date": "2024-01-10",
+    "channel": "Partner",
+    "basket": {
+      "amount": "313",
+      "items": "3"
+    },
+    "shipping_cost": "60",
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD008",
+    "date": "2024-01-09",
+    "channel": " App ",
+    "basket": {
+      "amount": 306,
+      "items": 2
+    },
+    "shipping_cost": 50,
+    "returned": true,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD007",
+    "date": "2024-01-08",
+    "channel": "App",
+    "basket": {
+      "amount": "299",
+      "items": "1"
+    },
+    "shipping_cost": "40",
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD006",
+    "date": "2024-01-07",
+    "channel": "web",
+    "basket": {
+      "amount": 292,
+      "items": 7
+    },
+    "shipping_cost": 30,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD005",
+    "date": "2024-01-06",
+    "channel": "Web",
+    "basket": {
+      "amount": 285,
+      "items": 6
+    },
+    "shipping_cost": 80,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD004",
+    "date": "2024-01-05",
+    "channel": "Partner",
+    "basket": {
+      "amount": 278,
+      "items": 5
+    },
+    "shipping_cost": 70,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD003",
+    "date": "2024-01-04",
+    "channel": " App ",
+    "basket": {
+      "amount": 271,
+      "items": 4
+    },
+    "shipping_cost": 60,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD002",
+    "date": "2024-01-03",
+    "channel": "App",
+    "basket": {
+      "amount": 264,
+      "items": 3
+    },
+    "shipping_cost": 50,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD001",
+    "date": "2024-01-02",
+    "channel": "web",
+    "basket": {
+      "amount": 257,
+      "items": 2
+    },
+    "shipping_cost": 40,
+    "returned": false,
+    "currency": "USD"
+  },
+  {
+    "order_id": "ORD000",
+    "date": "2024-01-01",
+    "channel": "Web",
+    "basket": {
+      "amount": "250",
+      "items": "1"
+    },
+    "shipping_cost": "30",
+    "returned": true,
+    "currency": "USD"
+  }
+]

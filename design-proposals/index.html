@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Filesure · Design proposals</title>
+    <link rel="stylesheet" href="shared/fonts.css" />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: "IBM Plex Sans", sans-serif;
+        color: #182231;
+        background: #f3f5f8;
+        line-height: 1.6;
+      }
+      a {
+        color: inherit;
+        text-underline-offset: 4px;
+      }
+      a:focus-visible {
+        outline: 3px solid #234bc6;
+        outline-offset: 5px;
+      }
+      header {
+        background: #182231;
+        color: white;
+        padding: 18px 5%;
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        font-size: 14px;
+      }
+      header a {
+        color: #e2e8f6;
+      }
+      main {
+        max-width: 1480px;
+        padding: 45px 5%;
+        margin: auto;
+      }
+      .top {
+        display: flex;
+        justify-content: space-between;
+        gap: 30px;
+        align-items: flex-end;
+      }
+      h1 {
+        font-weight: 500;
+        font-size: 44px;
+        line-height: 1.1;
+        letter-spacing: -1.8px;
+        margin: 0 0 17px;
+      }
+      p {
+        font-size: 16px;
+        color: #536174;
+        margin: 0;
+        max-width: 760px;
+      }
+      .scope {
+        font-size: 13px;
+        padding: 14px 18px;
+        border: 1px solid #c6cfdd;
+        background: white;
+        max-width: 320px;
+      }
+      .flow {
+        display: flex;
+        gap: 17px;
+        align-items: center;
+        font-size: 14px;
+        margin: 28px 0;
+        padding: 17px 0;
+        border-top: 1px solid #ccd4df;
+        border-bottom: 1px solid #ccd4df;
+      }
+      .flow span {
+        color: #536174;
+      }
+      .directions {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 30px;
+      }
+      .direction {
+        background: white;
+        border: 1px solid #cbd3df;
+      }
+      .direction > div {
+        padding: 25px;
+      }
+      .direction h2 {
+        font-size: 29px;
+        letter-spacing: -0.7px;
+        font-weight: 500;
+        margin: 5px 0 10px;
+      }
+      .direction small {
+        color: #536174;
+        font-size: 12px;
+      }
+      .direction p {
+        font-size: 14px;
+        line-height: 1.8;
+      }
+      .direction.margin h2 {
+        font-family: "Source Serif 4", serif;
+        font-size: 34px;
+        color: #252936;
+      }
+      .direction .thumb {
+        display: block;
+        aspect-ratio: 1.57;
+        overflow: hidden;
+        border-bottom: 1px solid #cbd3df;
+        background: #fff;
+      }
+      .direction img {
+        width: 100%;
+        display: block;
+        transition: transform 0.25s;
+      }
+      .direction .thumb:hover img {
+        transform: scale(1.015);
+      }
+      .palette {
+        display: flex;
+        gap: 7px;
+        margin: 20px 0;
+      }
+      .palette i {
+        display: block;
+        width: 28px;
+        height: 12px;
+        border: 1px solid #c3c8d2;
+        background: var(--swatch);
+      }
+      .links {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin-top: 20px;
+      }
+      .links a {
+        border: 1px solid #bac6d7;
+        padding: 10px 12px;
+        text-decoration: none;
+        font-size: 13px;
+      }
+      .links a:hover {
+        background: #edf2fa;
+      }
+      .links a:first-child {
+        background: #234bc6;
+        color: white;
+        border-color: #234bc6;
+      }
+      .margin .links a:first-child {
+        background: #aa3e29;
+        border-color: #aa3e29;
+      }
+      .recommend {
+        margin-top: 28px;
+        border-top: 2px solid #182231;
+        padding-top: 22px;
+      }
+      .recommend strong {
+        font-size: 18px;
+        font-weight: 500;
+      }
+      .recommend p {
+        font-size: 14px;
+        margin-top: 10px;
+      }
+      .research {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        margin-top: 25px;
+        font-size: 14px;
+      }
+      .research > span {
+        color: #536174;
+      }
+      .recommended {
+        font-size: 11px;
+        background: #e9eefb;
+        color: #1c3d9f;
+        padding: 4px 7px;
+        margin-left: 10px;
+      }
+      footer {
+        padding: 24px 5%;
+        background: #e9edf3;
+        color: #536174;
+        font-size: 13px;
+      }
+      code {
+        font-family: "IBM Plex Mono", monospace;
+        font-size: 12px;
+      }
+      @media (max-width: 800px) {
+        .top {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+        .scope {
+          max-width: none;
+          width: 100%;
+        }
+        .directions {
+          grid-template-columns: 1fr;
+        }
+        .flow {
+          font-size: 12px;
+          gap: 10px;
+          flex-wrap: wrap;
+        }
+        .top h1 {
+          font-size: 37px;
+        }
+        .research {
+          flex-direction: column;
+        }
+        .direction > div {
+          padding: 20px;
+        }
+        main {
+          padding-top: 30px;
+        }
+        header {
+          font-size: 12px;
+        }
+        .direction h2 {
+          font-size: 26px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          transition: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <strong>filesure. / Design review</strong
+      ><a href="research.html">Research, rationale & checks</a>
+    </header>
+    <main>
+      <div class="top">
+        <div>
+          <h1>Three screens.<br />Two considered directions.</h1>
+          <p>
+            Choose the visual language before we rebuild the product. Both
+            proposals are clickable, responsive, and use fictional snapshots
+            from the existing pipeline.
+          </p>
+        </div>
+        <div class="scope">
+          <strong>Approval boundary</strong><br />These are standalone HTML
+          proposals. The current Next.js application and pipeline have not been
+          changed.
+        </div>
+      </div>
+      <nav class="flow" aria-label="Proposed product flow">
+        <strong>01 / Welcome</strong><span>→</span
+        ><strong>02 / Upload or examples</strong><span>→</span
+        ><strong>03 / Dashboard</strong>
+      </nav>
+      <div class="directions">
+        <article class="direction">
+          <a
+            class="thumb"
+            href="ledger/welcome.html"
+            aria-label="Open Ledger welcome proposal"
+            ><img
+              src="checks/ledger-welcome.png"
+              alt="Ledger welcome: white canvas, cobalt action, precise sans typography, and a record transformation interaction."
+          /></a>
+          <div>
+            <small
+              >Direction A<span class="recommended">Recommended</span></small
+            >
+            <h2>Ledger</h2>
+            <p>
+              A precise accounting workspace. White surfaces, solid cobalt,
+              disciplined rules, and tabular figures. The interface gets out of
+              the way; warnings don't.
+            </p>
+            <div class="palette" aria-label="White, ink, cobalt, alert yellow">
+              <i style="--swatch: #fff"></i><i style="--swatch: #182231"></i
+              ><i style="--swatch: #234bc6"></i
+              ><i style="--swatch: #ffdc55"></i>
+            </div>
+            <p>
+              <strong>Type:</strong> IBM Plex Sans + IBM Plex Mono.<br /><strong
+                >Feel:</strong
+              >
+              quick, clear, analytical.<br /><strong>Best fit:</strong> regular
+              analysis and financial evidence.
+            </p>
+            <div class="links">
+              <a href="ledger/welcome.html">01 Welcome</a
+              ><a href="ledger/source.html">02 Choose data</a
+              ><a href="ledger/dashboard.html">03 Dashboard</a>
+            </div>
+          </div>
+        </article>
+        <article class="direction margin">
+          <a
+            class="thumb"
+            href="margin/welcome.html"
+            aria-label="Open Margin welcome proposal"
+            ><img
+              src="checks/margin-welcome.png"
+              alt="Margin welcome: editorial serif typography, ink and vermilion accents, and a paper-like record comparison."
+          /></a>
+          <div>
+            <small>Direction B</small>
+            <h2>Margin</h2>
+            <p>
+              An analytical report with an editorial voice. A regular serif
+              headline, vermilion actions, and wide charts. Facts are given room
+              to be read, not dressed up.
+            </p>
+            <div
+              class="palette"
+              aria-label="Paper white, graphite, vermilion, alert yellow"
+            >
+              <i style="--swatch: #fffdfa"></i><i style="--swatch: #252936"></i
+              ><i style="--swatch: #aa3e29"></i
+              ><i style="--swatch: #ffdc55"></i>
+            </div>
+            <p>
+              <strong>Type:</strong> Source Serif 4 + IBM Plex Sans; mono for
+              precise data.<br /><strong>Feel:</strong> composed, distinctive,
+              report-led.<br /><strong>Best fit:</strong> presentations and
+              longer analytical reading.
+            </p>
+            <div class="links">
+              <a href="margin/welcome.html">01 Welcome</a
+              ><a href="margin/source.html">02 Choose data</a
+              ><a href="margin/dashboard.html">03 Dashboard</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="recommend">
+        <strong
+          >My recommendation: Ledger's workspace, with Margin's editorial
+          restraint.</strong
+        >
+        <p>
+          Ledger keeps dense financial data easiest to scan. Margin offers a
+          more distinctive welcome screen. You can approve one complete
+          direction or mix individual screens.
+        </p>
+        <p>
+          Try clicking the tagline, sorting the records on the welcome screen,
+          choosing examples, switching Raw/Cleaned, opening caution evidence,
+          filtering treatments, and toggling motion. Uploads validate syntax
+          only; the dashboard remains an explicitly labelled sample preview.
+        </p>
+      </div>
+      <div class="research">
+        <a href="research.html"
+          >Read the research and anti-generic-design audit</a
+        ><span
+          >Next step: your approval. No product redesign has been applied.</span
+        >
+      </div>
+    </main>
+    <footer>
+      Standalone previews · Bundled open-source fonts · No third-party runtime
+      requests · Keyboard access and reduced-motion support
+    </footer>
+  </body>
+</html>

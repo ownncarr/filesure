@@ -1,0 +1,683 @@
+{
+  "title": "Northstar Retail · Store performance",
+  "note": "Synthetic stress-test dataset. Invented records and figures.",
+  "organization": {
+    "name": "Northstar Retail",
+    "sector": "Retail",
+    "country": "India"
+  },
+  "data": {
+    "transactions": [
+      {
+        "id": "TX010",
+        "date": "2024-01-11",
+        "region": "West",
+        "sales": 4567,
+        "units": 22,
+        "cost": 1900,
+        "currency": "INR"
+      },
+      {
+        "id": "TX006",
+        "date": "2024-01-07",
+        "region": "North",
+        "sales": 2736,
+        "units": 18,
+        "cost": 1820,
+        "currency": "INR"
+      },
+      {
+        "id": "TX071",
+        "date": "2024-03-12",
+        "region": "East",
+        "sales": 4751,
+        "units": 13,
+        "cost": 3120,
+        "currency": "INR"
+      },
+      {
+        "id": "TX070",
+        "date": "2024-03-11",
+        "region": "West",
+        "sales": "4570",
+        "units": "12",
+        "cost": "3100",
+        "currency": "INR"
+      },
+      {
+        "id": "TX069",
+        "date": "2024-03-10",
+        "region": "South",
+        "sales": 5139,
+        "units": 25,
+        "cost": 3080,
+        "currency": "INR"
+      },
+      {
+        "id": "TX068",
+        "date": "2024-03-09",
+        "region": "SOUTH",
+        "sales": null,
+        "units": null,
+        "cost": null,
+        "currency": "INR"
+      },
+      {
+        "id": "TX067",
+        "date": "2024-03-08",
+        "region": " north ",
+        "sales": 4777,
+        "units": 23,
+        "cost": 3040,
+        "currency": "INR"
+      },
+      {
+        "id": "TX066",
+        "date": "07/03/2024",
+        "region": "North",
+        "sales": 4596,
+        "units": 22,
+        "cost": 3020,
+        "currency": "INR"
+      },
+      {
+        "id": "TX065",
+        "date": "2024-03-06",
+        "region": "East",
+        "sales": 4415,
+        "units": 21,
+        "cost": 3000,
+        "currency": "INR"
+      },
+      {
+        "id": "TX064",
+        "date": "2024-03-05",
+        "region": "West",
+        "sales": 4984,
+        "units": 20,
+        "cost": 2980,
+        "currency": "INR"
+      },
+      {
+        "id": "TX063",
+        "date": "2024-03-04",
+        "region": "South",
+        "sales": "4,803",
+        "units": "19",
+        "cost": "2,960",
+        "currency": "INR"
+      },
+      {
+        "id": "TX062",
+        "date": "2024-03-03",
+        "region": "SOUTH",
+        "sales": 4622,
+        "units": 18,
+        "cost": 2940,
+        "currency": "INR"
+      },
+      {
+        "id": "TX061",
+        "date": "2024-03-02",
+        "region": " north ",
+        "sales": 4441,
+        "units": 17,
+        "cost": 2920,
+        "currency": "INR"
+      },
+      {
+        "id": "TX060",
+        "date": "2024-03-01",
+        "region": "North",
+        "sales": 4260,
+        "units": 16,
+        "cost": 2900,
+        "currency": "INR"
+      },
+      {
+        "id": "TX059",
+        "date": "2024-02-29",
+        "region": "East",
+        "sales": 4829,
+        "units": 15,
+        "cost": 2880,
+        "currency": "INR"
+      },
+      {
+        "id": "TX058",
+        "date": "2024-02-28",
+        "region": "West",
+        "sales": 4648,
+        "units": 14,
+        "cost": 2860,
+        "currency": "INR"
+      },
+      {
+        "id": "TX057",
+        "date": "2024-02-27",
+        "region": "South",
+        "sales": 4467,
+        "units": 13,
+        "cost": 2840,
+        "currency": "INR"
+      },
+      {
+        "id": "TX056",
+        "date": "2024-02-26",
+        "region": "SOUTH",
+        "sales": "4286",
+        "units": "12",
+        "cost": "2820",
+        "currency": "INR"
+      },
+      {
+        "id": "TX055",
+        "date": "25/02/2024",
+        "region": " north ",
+        "sales": 4105,
+        "units": 25,
+        "cost": 2800,
+        "currency": "INR"
+      },
+      {
+        "id": "TX054",
+        "date": "2024-02-24",
+        "region": "North",
+        "sales": "4,674",
+        "units": "24",
+        "cost": "2,780",
+        "currency": "INR"
+      },
+      {
+        "id": "TX053",
+        "date": "2024-02-23",
+        "region": "East",
+        "sales": 4493,
+        "units": 23,
+        "cost": 2760,
+        "currency": "INR"
+      },
+      {
+        "id": "TX052",
+        "date": "2024-02-22",
+        "region": "West",
+        "sales": 4312,
+        "units": 22,
+        "cost": 2740,
+        "currency": "INR"
+      },
+      {
+        "id": "TX051",
+        "date": "2024-02-21",
+        "region": "South",
+        "sales": null,
+        "units": null,
+        "cost": null,
+        "currency": "INR"
+      },
+      {
+        "id": "TX050",
+        "date": "2024-02-20",
+        "region": "SOUTH",
+        "sales": 3950,
+        "units": 20,
+        "cost": 2700,
+        "currency": "INR"
+      },
+      {
+        "id": "TX049",
+        "date": "2024-02-19",
+        "region": " north ",
+        "sales": "4519",
+        "units": "19",
+        "cost": "2680",
+        "currency": "INR"
+      },
+      {
+        "id": "TX048",
+        "date": "2024-02-18",
+        "region": "North",
+        "sales": 4338,
+        "units": 18,
+        "cost": 2660,
+        "currency": "INR"
+      },
+      {
+        "id": "TX047",
+        "date": "2024-02-17",
+        "region": "East",
+        "sales": 4157,
+        "units": 17,
+        "cost": 2640,
+        "currency": "INR"
+      },
+      {
+        "id": "TX046",
+        "date": "2024-02-16",
+        "region": "West",
+        "sales": 3976,
+        "units": 16,
+        "cost": 2620,
+        "currency": "INR"
+      },
+      {
+        "id": "TX045",
+        "date": "2024-02-15",
+        "region": "South",
+        "sales": "not available",
+        "units": "15",
+        "cost": "2,600",
+        "currency": "INR"
+      },
+      {
+        "id": "TX044",
+        "date": "14/02/2024",
+        "region": "SOUTH",
+        "sales": 4364,
+        "units": 14,
+        "cost": 2580,
+        "currency": "INR"
+      },
+      {
+        "id": "TX043",
+        "date": "2024-02-13",
+        "region": " north ",
+        "sales": 4183,
+        "units": 13,
+        "cost": 2560,
+        "currency": "INR"
+      },
+      {
+        "id": "TX042",
+        "date": "2024-02-12",
+        "region": "North",
+        "sales": "4002",
+        "units": "12",
+        "cost": "2540",
+        "currency": "INR"
+      },
+      {
+        "id": "TX041",
+        "date": "2024-02-11",
+        "region": "East",
+        "sales": 3821,
+        "units": 25,
+        "cost": 2520,
+        "currency": "INR"
+      },
+      {
+        "id": "TX040",
+        "date": "2024-02-10",
+        "region": "West",
+        "sales": 3640,
+        "units": 24,
+        "cost": 2500,
+        "currency": "INR"
+      },
+      {
+        "id": "TX039",
+        "date": "2024-02-09",
+        "region": "South",
+        "sales": 4209,
+        "units": 23,
+        "cost": 2480,
+        "currency": "INR"
+      },
+      {
+        "id": "TX038",
+        "date": "2024-02-08",
+        "region": "SOUTH",
+        "sales": 4028,
+        "units": 22,
+        "cost": 2460,
+        "currency": "INR"
+      },
+      {
+        "id": "TX037",
+        "date": "2024-02-07",
+        "region": " north ",
+        "sales": 3847,
+        "units": 21,
+        "cost": 2440,
+        "currency": "INR"
+      },
+      {
+        "id": "TX036",
+        "date": "2024-02-06",
+        "region": "North",
+        "sales": "3,666",
+        "units": "20",
+        "cost": "2,420",
+        "currency": "INR"
+      },
+      {
+        "id": "TX035",
+        "date": "2024-02-05",
+        "region": "East",
+        "sales": "3485",
+        "units": "19",
+        "cost": "2400",
+        "currency": "INR"
+      },
+      {
+        "id": "TX034",
+        "date": "2024-02-31",
+        "region": "West",
+        "sales": null,
+        "units": null,
+        "cost": null,
+        "currency": "INR"
+      },
+      {
+        "id": "TX033",
+        "date": "03/02/2024",
+        "region": "South",
+        "sales": 3873,
+        "units": 17,
+        "cost": 2360,
+        "currency": "INR"
+      },
+      {
+        "id": "TX032",
+        "date": "2024-02-02",
+        "region": "SOUTH",
+        "sales": 3692,
+        "units": 16,
+        "cost": 2340,
+        "currency": "INR"
+      },
+      {
+        "id": "TX031",
+        "date": "2024-02-01",
+        "region": " north ",
+        "sales": 3511,
+        "units": 15,
+        "cost": 2320,
+        "currency": "INR"
+      },
+      {
+        "id": "TX030",
+        "date": "2024-01-31",
+        "region": "North",
+        "sales": 3330,
+        "units": 14,
+        "cost": 2300,
+        "currency": "INR"
+      },
+      {
+        "id": "TX029",
+        "date": "2024-01-30",
+        "region": "East",
+        "sales": 3899,
+        "units": 13,
+        "cost": 2280,
+        "currency": "INR"
+      },
+      {
+        "id": "TX028",
+        "date": "2024-01-29",
+        "region": "West",
+        "sales": 980000,
+        "units": "12",
+        "cost": "2260",
+        "currency": "INR"
+      },
+      {
+        "id": "TX027",
+        "date": "2024-01-28",
+        "region": "South",
+        "sales": "3,537",
+        "units": "25",
+        "cost": "2,240",
+        "currency": "INR"
+      },
+      {
+        "id": "TX026",
+        "date": "2024-01-27",
+        "region": "SOUTH",
+        "sales": 3356,
+        "units": 24,
+        "cost": 2220,
+        "currency": "INR"
+      },
+      {
+        "id": "TX025",
+        "date": "2024-01-26",
+        "region": " north ",
+        "sales": 3175,
+        "units": 23,
+        "cost": 2200,
+        "currency": "INR"
+      },
+      {
+        "id": "TX024",
+        "date": "2024-01-25",
+        "region": "North",
+        "sales": 3744,
+        "units": 22,
+        "cost": 2180,
+        "currency": "INR"
+      },
+      {
+        "id": "TX023",
+        "date": "2024-01-24",
+        "region": "East",
+        "sales": 3563,
+        "units": 21,
+        "cost": 2160,
+        "currency": "INR"
+      },
+      {
+        "id": "TX022",
+        "date": "23/01/2024",
+        "region": "West",
+        "sales": 3382,
+        "units": 20,
+        "cost": 2140,
+        "currency": "INR"
+      },
+      {
+        "id": "TX021",
+        "date": "2024-01-22",
+        "region": "South",
+        "sales": "3201",
+        "units": "19",
+        "cost": "2120",
+        "currency": "INR"
+      },
+      {
+        "id": "TX020",
+        "date": "2024-01-21",
+        "region": "SOUTH",
+        "sales": 3020,
+        "units": 18,
+        "cost": 2100,
+        "currency": "INR"
+      },
+      {
+        "id": "TX019",
+        "date": "2024-01-20",
+        "region": " north ",
+        "sales": 3589,
+        "units": 17,
+        "cost": 2080,
+        "currency": "INR"
+      },
+      {
+        "id": "TX018",
+        "date": "2024-01-19",
+        "region": "North",
+        "sales": "3,408",
+        "units": "16",
+        "cost": "2,060",
+        "currency": "INR"
+      },
+      {
+        "id": "TX017",
+        "date": "2024-01-18",
+        "region": "East",
+        "sales": null,
+        "units": null,
+        "cost": null,
+        "currency": "INR"
+      },
+      {
+        "id": "TX016",
+        "date": "2024-01-17",
+        "region": "West",
+        "sales": 3046,
+        "units": 14,
+        "cost": 2020,
+        "currency": "INR"
+      },
+      {
+        "id": "TX015",
+        "date": "2024-01-16",
+        "region": "South",
+        "sales": 2865,
+        "units": 13,
+        "cost": 2000,
+        "currency": "INR"
+      },
+      {
+        "id": "TX014",
+        "date": "2024-01-15",
+        "region": "SOUTH",
+        "sales": "3434",
+        "units": "12",
+        "cost": "1980",
+        "currency": "INR"
+      },
+      {
+        "id": "TX013",
+        "date": "2024-01-14",
+        "region": " north ",
+        "sales": 3253,
+        "units": 25,
+        "cost": 1960,
+        "currency": "INR"
+      },
+      {
+        "id": "TX012",
+        "date": "2024-01-13",
+        "region": "North",
+        "sales": 3072,
+        "units": 24,
+        "cost": 1940,
+        "currency": "INR"
+      },
+      {
+        "id": "TX011",
+        "date": "12/01/2024",
+        "region": "East",
+        "sales": 2891,
+        "units": 23,
+        "cost": 1920,
+        "currency": "INR"
+      },
+      {
+        "id": "TX010",
+        "date": "2024-01-11",
+        "region": "West",
+        "sales": 2710,
+        "units": 22,
+        "cost": 1900,
+        "currency": "INR"
+      },
+      {
+        "id": "TX009",
+        "date": "2024-01-10",
+        "region": "South",
+        "sales": "3,279",
+        "units": "21",
+        "cost": "1,880",
+        "currency": "INR"
+      },
+      {
+        "id": "TX008",
+        "date": "2024-01-09",
+        "region": "SOUTH",
+        "sales": 3098,
+        "units": 20,
+        "cost": 1860,
+        "currency": "INR"
+      },
+      {
+        "id": "TX007",
+        "date": "2024-01-08",
+        "region": " north ",
+        "sales": "2917",
+        "units": "19",
+        "cost": "1840",
+        "currency": "INR"
+      },
+      {
+        "id": "TX006",
+        "date": "2024-01-07",
+        "region": "North",
+        "sales": 2736,
+        "units": 18,
+        "cost": 1820,
+        "currency": "INR"
+      },
+      {
+        "id": "TX005",
+        "date": "2024-01-06",
+        "region": "East",
+        "sales": 2555,
+        "units": 17,
+        "cost": 1800,
+        "currency": "INR"
+      },
+      {
+        "id": "TX004",
+        "date": "2024-01-05",
+        "region": "West",
+        "sales": 3124,
+        "units": 16,
+        "cost": 1780,
+        "currency": "INR"
+      },
+      {
+        "id": "TX003",
+        "date": "2024-01-04",
+        "region": "South",
+        "sales": 2943,
+        "units": 15,
+        "cost": 1760,
+        "currency": "INR"
+      },
+      {
+        "id": "TX002",
+        "date": "2024-01-03",
+        "region": "SOUTH",
+        "sales": 2762,
+        "units": 14,
+        "cost": 1740,
+        "currency": "INR"
+      },
+      {
+        "id": "TX001",
+        "date": "2024-01-02",
+        "region": " north ",
+        "sales": 2581,
+        "units": 13,
+        "cost": 1720,
+        "currency": "INR"
+      },
+      {
+        "id": "TX000",
+        "date": "01/01/2024",
+        "region": "North",
+        "sales": "2,400",
+        "units": "12",
+        "cost": "1,700",
+        "currency": "INR"
+      }
+    ]
+  },
+  "tags": [
+    "synthetic",
+    "messy"
+  ]
+}

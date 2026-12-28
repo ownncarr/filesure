@@ -1,0 +1,159 @@
+{
+  "checkedAt": "2026-12-28T17:24:48.632Z",
+  "scope": "Standalone HTML proposals only",
+  "checks": [
+    {
+      "direction": "ledger",
+      "passed": true,
+      "desktop": "1440 × 1000",
+      "mobile": "390 × 844",
+      "screens": 3,
+      "exampleDatasets": 7,
+      "checks": [
+        "tagline navigation",
+        "record alignment animation",
+        "invalid JSON error",
+        "valid JSON preview boundary",
+        "sample selection",
+        "Raw / Cleaned figures",
+        "warning dialog",
+        "exact-value table",
+        "keyboard chart navigation",
+        "handling search/filter",
+        "download",
+        "all example charts",
+        "mobile overflow",
+        "OS reduced motion",
+        "no external requests",
+        "no JavaScript errors",
+        "no broken assets"
+      ]
+    },
+    {
+      "direction": "margin",
+      "passed": true,
+      "desktop": "1440 × 1000",
+      "mobile": "390 × 844",
+      "screens": 3,
+      "exampleDatasets": 7,
+      "checks": [
+        "tagline navigation",
+        "record alignment animation",
+        "invalid JSON error",
+        "valid JSON preview boundary",
+        "sample selection",
+        "Raw / Cleaned figures",
+        "warning dialog",
+        "exact-value table",
+        "keyboard chart navigation",
+        "handling search/filter",
+        "download",
+        "all example charts",
+        "mobile overflow",
+        "OS reduced motion",
+        "no external requests",
+        "no JavaScript errors",
+        "no broken assets"
+      ]
+    }
+  ],
+  "contrast": [
+    {
+      "label": "Ledger body",
+      "foreground": "#182231",
+      "background": "#ffffff",
+      "ratio": 16.01,
+      "minimum": 4.5,
+      "passed": true
+    },
+    {
+      "label": "Ledger secondary text",
+      "foreground": "#536174",
+      "background": "#ffffff",
+      "ratio": 6.31,
+      "minimum": 4.5,
+      "passed": true
+    },
+    {
+      "label": "Ledger action",
+      "foreground": "#ffffff",
+      "background": "#234bc6",
+      "ratio": 7.26,
+      "minimum": 4.5,
+      "passed": true
+    },
+    {
+      "label": "Ledger chart",
+      "foreground": "#214cbd",
+      "background": "#ffffff",
+      "ratio": 7.41,
+      "minimum": 3,
+      "passed": true
+    },
+    {
+      "label": "Ledger secondary chart",
+      "foreground": "#6c83b0",
+      "background": "#ffffff",
+      "ratio": 3.81,
+      "minimum": 3,
+      "passed": true
+    },
+    {
+      "label": "Margin body",
+      "foreground": "#252936",
+      "background": "#fffdfa",
+      "ratio": 14.27,
+      "minimum": 4.5,
+      "passed": true
+    },
+    {
+      "label": "Margin secondary text",
+      "foreground": "#5d5c65",
+      "background": "#fffdfa",
+      "ratio": 6.5,
+      "minimum": 4.5,
+      "passed": true
+    },
+    {
+      "label": "Margin action",
+      "foreground": "#ffffff",
+      "background": "#aa3e29",
+      "ratio": 6.12,
+      "minimum": 4.5,
+      "passed": true
+    },
+    {
+      "label": "Margin chart",
+      "foreground": "#343b52",
+      "background": "#fffdfa",
+      "ratio": 10.92,
+      "minimum": 3,
+      "passed": true
+    },
+    {
+      "label": "Margin secondary chart",
+      "foreground": "#b27864",
+      "background": "#fffdfa",
+      "ratio": 3.59,
+      "minimum": 3,
+      "passed": true
+    },
+    {
+      "label": "Caution text",
+      "foreground": "#332700",
+      "background": "#ffdc55",
+      "ratio": 10.92,
+      "minimum": 4.5,
+      "passed": true
+    },
+    {
+      "label": "Error text",
+      "foreground": "#b32634",
+      "background": "#fff1f2",
+      "ratio": 5.89,
+      "minimum": 4.5,
+      "passed": true
+    }
+  ],
+  "productionFiles": "Verified unchanged with SHA-256 comparison"
+}

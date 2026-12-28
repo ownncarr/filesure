@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Ledger · Source | Filesure design proposal</title>
+    <meta
+      name="description"
+      content="Standalone Filesure design proposal. Original app remains unchanged."
+    />
+    <link rel="stylesheet" href="../shared/fonts.css" />
+    <link rel="stylesheet" href="../shared/proposal.css" />
+    <script defer src="../shared/data.js"></script>
+    <script defer src="../shared/prototype.js"></script>
+  </head>
+  <body data-direction="ledger" data-screen="source">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="review-bar">
+      <a href="../index.html">Design proposals</a
+      ><span
+        >A / Ledger · Source<span class="review-note">
+          · not the live application</span
+        ></span
+      ><a href="../margin/source.html">Compare Margin</a>
+    </div>
+    <header class="product-head">
+      <a class="wordmark" href="welcome.html" aria-label="Filesure welcome"
+        ><span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i></span
+        ><span>filesure<span class="logo-period">.</span></span></a
+      ><span class="screen-position">02 / Choose your data</span
+      ><button class="motion-toggle" data-motion aria-pressed="true">
+        Motion on
+      </button>
+    </header>
+    <main id="main" class="source-main">
+      <nav class="journey" aria-label="Progress">
+        <a href="welcome.html">Welcome</a><span>/</span
+        ><strong aria-current="step">Choose data</strong><span>/</span
+        ><span>Dashboard</span>
+      </nav>
+      <div class="source-heading">
+        <h1>
+          Choose your<br class="desktop-only" />
+          starting point.
+        </h1>
+        <p>
+          Use your own records, or explore a dataset<br class="desktop-only" />
+          that already has a few things to say.
+        </p>
+      </div>
+      <div class="source-layout">
+        <section class="upload-panel source-panel">
+          <div class="path-title">
+            <span class="path-number">01</span>
+            <h2>Your JSON</h2>
+            <button id="choose-upload" class="text-button">Choose file</button>
+          </div>
+          <div id="dropzone" class="dropzone">
+            <svg
+              viewBox="0 0 32 32"
+              width="36"
+              height="36"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M16 22V5m-7 7 7-7 7 7M6 21v6h20v-6"
+                stroke="currentColor"
+                stroke-width="1.8"
+              />
+            </svg>
+            <h3>Drop your JSON here.</h3>
+            <p>
+              Nested objects, arrays, company filings.<br />Start with the data
+              you have.
+            </p>
+            <button id="browse-file" class="secondary-button">
+              Browse files</button
+            ><input
+              id="json-input"
+              type="file"
+              accept=".json,application/json"
+              hidden
+              aria-label="Upload JSON"
+            /><small>JSON · up to 5 MB · checked in your browser</small>
+            <p id="upload-filename" class="file-result" aria-live="polite"></p>
+          </div>
+          <div
+            id="upload-error"
+            class="upload-error"
+            role="alert"
+            tabindex="-1"
+            hidden
+          >
+            <strong>We couldn't read this file.</strong>
+            <p id="error-message"></p>
+          </div>
+          <p class="upload-note" id="upload-note">
+            Design preview only: uploads are syntax-checked locally. The
+            dashboard uses fictional sample figures.
+          </p>
+        </section>
+        <section class="examples-panel source-panel active-source">
+          <div class="path-title">
+            <span class="path-number">02</span>
+            <h2>An example</h2>
+            <button id="choose-examples" class="text-button">
+              Use examples
+            </button>
+          </div>
+          <p class="examples-intro">
+            Realistic mess. Fictional records. Seven ways to explore.
+          </p>
+          <div id="example-list" class="example-list">
+            <p>Loading bundled example descriptions…</p>
+          </div>
+          <a
+            id="preview-link"
+            class="text-link"
+            href="../shared/examples/filings.json"
+            download
+            >Download the selected source JSON</a
+          >
+        </section>
+      </div>
+      <div class="source-confirmation">
+        <div>
+          <span id="selection-kind">Example dataset</span
+          ><strong id="selection-name">Company filings</strong>
+          <p id="source-status" role="status">19 fictional source records</p>
+        </div>
+        <button id="build-preview" class="primary-button">
+          <span id="build-text">Open dashboard preview</span
+          ><svg
+            viewBox="0 0 24 24"
+            width="20"
+            height="20"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M4 12h15m-6-6 6 6-6 6"
+              stroke="currentColor"
+              stroke-width="1.8"
+            />
+          </svg>
+        </button>
+      </div>
+    </main>
+    <footer class="product-footer">
+      <span>Filesure / Ledger</span
+      ><span>Design review · Fictional example figures</span
+      ><a href="../research.html">Design rationale & research</a>
+    </footer>
+  </body>
+</html>

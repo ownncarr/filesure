@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Filesure · Research and design rationale</title>
+    <link rel="stylesheet" href="shared/fonts.css" />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #fff;
+        color: #182231;
+        font:
+          16px/1.8 "IBM Plex Sans",
+          sans-serif;
+      }
+      main {
+        max-width: 1000px;
+        margin: 40px auto;
+        padding: 0 5%;
+      }
+      h1 {
+        font-size: 39px;
+        line-height: 1.2;
+        font-weight: 500;
+        letter-spacing: -1px;
+      }
+      h2 {
+        font-size: 25px;
+        font-weight: 500;
+        margin-top: 35px;
+      }
+      h3 {
+        font-size: 18px;
+        font-weight: 500;
+      }
+      p,
+      li {
+        color: #536174;
+      }
+      a {
+        color: #234bc6;
+        text-underline-offset: 4px;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        font-size: 14px;
+      }
+      th,
+      td {
+        padding: 13px;
+        border-bottom: 1px solid #d6dce5;
+        text-align: left;
+        vertical-align: top;
+      }
+      th {
+        color: #182231;
+        background: #f2f4f8;
+        font-weight: 500;
+      }
+      td {
+        color: #536174;
+      }
+      code {
+        font:
+          13px "IBM Plex Mono",
+          monospace;
+      }
+      .note {
+        padding: 18px;
+        background: #fff0b0;
+        color: #332700;
+        border: 1px solid #d2ae39;
+      }
+      .swatches {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      .swatches span {
+        padding: 8px 12px;
+        background: var(--bg);
+        color: var(--fg);
+        border: 1px solid #c8cdd6;
+        font-size: 13px;
+      }
+      nav {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+        margin: 20px 0;
+      }
+      .table {
+        overflow: auto;
+      }
+      footer {
+        border-top: 1px solid #d6dce5;
+        padding: 25px 0;
+        font-size: 13px;
+        margin-top: 30px;
+      }
+      @media (max-width: 620px) {
+        h1 {
+          font-size: 32px;
+        }
+        body {
+          font-size: 15px;
+        }
+        td,
+        th {
+          padding: 10px;
+        }
+        table {
+          min-width: 620px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <nav>
+        <a href="index.html">All proposals</a
+        ><a href="ledger/welcome.html">Ledger walkthrough</a
+        ><a href="margin/welcome.html">Margin walkthrough</a>
+      </nav>
+      <h1>A design language for evidence,<br />not decoration.</h1>
+      <p>Research and proposal rationale · 28 December 2026</p>
+      <p class="note">
+        These prototypes are for design approval. The current Next.js
+        application and pipeline are unchanged. A chosen direction will be
+        implemented only after your approval.
+      </p>
+      <h2>What the research says</h2>
+      <p>
+        “AI slop” is a subjective critique of repeated defaults, not a reliable
+        test of whether AI made something. The useful question is whether the
+        choices serve the product. A recent
+        <a
+          href="https://supercharge.design/blog/60-signs-of-ai-slop-in-ui-design"
+          >Supercharge design critique</a
+        >
+        highlights generic palettes, repetitive layouts, weak hierarchy, and
+        unnecessary decoration. A font, a card, or a blue accent is not
+        automatically a design failure.
+      </p>
+      <p>
+        For financial analytics,
+        <a
+          href="https://www.carbondesignsystem.com/building-blocks/data-visualization/dashboards"
+          >Carbon's dashboard guidance</a
+        >
+        is a stronger functional reference: prioritize important metrics, keep
+        chart conventions consistent, expose detail on demand, and annotate
+        meaningful exceptions. Its
+        <a
+          href="https://www.carbondesignsystem.com/building-blocks/core/components/data-table/guidelines"
+          >table guidance</a
+        >
+        supports structured rows, clear toolbars, and expandable evidence.
+      </p>
+      <p>
+        Warnings must communicate through words and symbols as well as colour.
+        See
+        <a href="https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html"
+          >W3C guidance on using colour</a
+        >. Motion should be controllable; the prototype offers both an explicit
+        toggle and operating-system reduced-motion support, following
+        <a
+          href="https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions.html"
+          >W3C guidance on interaction-triggered animation</a
+        >. These choices are not a claim of full WCAG conformance.
+      </p>
+      <h2>The checklist applied to both directions</h2>
+      <div class="table">
+        <table>
+          <thead>
+            <tr>
+              <th>Pattern to question</th>
+              <th>Decision in these proposals</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Generic gradient or glowing background</td>
+              <td>
+                Flat surfaces. Solid accents have a role: actions, observed
+                data, warnings, or exclusions.
+              </td>
+            </tr>
+            <tr>
+              <td>Identical rounded cards for every idea</td>
+              <td>
+                A task layout for choosing data, a ruled numerical strip, chart
+                regions, and a proper evidence table. Containers follow content.
+              </td>
+            </tr>
+            <tr>
+              <td>Decorative icon badges everywhere</td>
+              <td>
+                Icons are limited to an action or a warning. The record graphic
+                explains an actual transformation.
+              </td>
+            </tr>
+            <tr>
+              <td>Big marketing hero on every screen</td>
+              <td>
+                The tagline appears on Welcome only. Data selection is a task;
+                the dashboard starts with the dataset and exceptions.
+              </td>
+            </tr>
+            <tr>
+              <td>Tiny, pale text masquerading as elegance</td>
+              <td>
+                Readable body copy, dark labels, prominent numerical values, and
+                explicit units. Density comes from structure, not faded text.
+              </td>
+            </tr>
+            <tr>
+              <td>Font personality without a system</td>
+              <td>
+                Ledger uses one interface family plus numerical mono. Margin
+                uses regular editorial serif for headings, sans for controls,
+                and mono only where precision matters.
+              </td>
+            </tr>
+            <tr>
+              <td>Random emphasis and italicised words</td>
+              <td>
+                The requested tagline stays intact. No gradient words, arbitrary
+                italics, or elaborate headline gimmicks.
+              </td>
+            </tr>
+            <tr>
+              <td>Endless empty space or arbitrary bento asymmetry</td>
+              <td>
+                Whitespace separates levels of importance. The chart and its
+                evidence have related placement; unrelated regions do not share
+                decorative boxes.
+              </td>
+            </tr>
+            <tr>
+              <td>Generic copy and invented trust markers</td>
+              <td>
+                Text describes actual records and treatments. No fake customer
+                logos, testimonials, ratings, uptime dots, or “AI-powered”
+                labels.
+              </td>
+            </tr>
+            <tr>
+              <td>Decorative motion that delays reading</td>
+              <td>
+                One short arrival, intentional record alignment, chart drawing,
+                and interaction feedback. No looping gradients, parallax,
+                typewriter text, or count-up figures.
+              </td>
+            </tr>
+            <tr>
+              <td>Low-salience warnings or colour-only status</td>
+              <td>
+                Persistent yellow notice, a warning symbol, explicit
+                uncertainty, and a direct evidence action. Upload errors use red
+                plus a clear message.
+              </td>
+            </tr>
+            <tr>
+              <td>Beautiful controls that do nothing</td>
+              <td>
+                Navigation, file syntax validation, example selection,
+                Raw/Cleaned switching, dialogs, table filters, downloads, and
+                motion controls work. Prototype limits are stated.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <h2>Three distinct screen responsibilities</h2>
+      <ol>
+        <li>
+          <strong>Welcome:</strong> your exact tagline is the main clickable
+          entry point. A labelled interaction shows records becoming an ordered
+          reading. One primary action takes the user forward.
+        </li>
+        <li>
+          <strong>Choose data:</strong> two explicit paths: upload JSON or
+          choose one of seven examples. Errors appear beside the file input. The
+          selected source and next action remain visible.
+        </li>
+        <li>
+          <strong>Dashboard:</strong> dataset identification, mode selection,
+          exceptions, high-contrast figures, five charts, statistical context,
+          then the full handling table. No left navigation panel.
+        </li>
+      </ol>
+      <h2>Colour and typography</h2>
+      <h3>Ledger / accounting workspace</h3>
+      <div class="swatches">
+        <span style="--bg: #fff; --fg: #182231">Paper / #FFFFFF</span
+        ><span style="--bg: #182231; --fg: #fff">Ink / #182231</span
+        ><span style="--bg: #234bc6; --fg: #fff">Action / #234BC6</span
+        ><span style="--bg: #ffdc55; --fg: #332700">Caution / #FFDC55</span>
+      </div>
+      <p>
+        IBM Plex Sans for the interface, IBM Plex Mono for exact figures and
+        record evidence. Tabular numerals align accounting values. No decorative
+        serif or extra display family.
+      </p>
+      <h3>Margin / analytical report</h3>
+      <div class="swatches">
+        <span style="--bg: #fffdfa; --fg: #252936">Paper / #FFFDFA</span
+        ><span style="--bg: #252936; --fg: #fffdfa">Ink / #252936</span
+        ><span style="--bg: #aa3e29; --fg: #fff">Action / #AA3E29</span
+        ><span style="--bg: #ffdc55; --fg: #332700">Caution / #FFDC55</span>
+      </div>
+      <p>
+        Source Serif 4 gives headings a financial-journal voice; IBM Plex Sans
+        keeps controls familiar. Numerical evidence stays aligned. Charts occupy
+        the full reading width and context follows below, rather than in a side
+        note.
+      </p>
+      <p>
+        Body text is generally 14–17 px, key figures 31–45 px, chart titles
+        18–25 px. Small labels identify context, not the important result.
+        Colour roles and chart units remain consistent across modes. Supplied
+        units in Raw mode are explicitly described as potentially incomparable.
+      </p>
+      <h2>Motion specification</h2>
+      <div class="table">
+        <table>
+          <thead>
+            <tr>
+              <th>Interaction</th>
+              <th>Timing</th>
+              <th>Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Heading arrival</td>
+              <td>450 ms, 7 px vertical travel</td>
+              <td>Orient the user without hiding text behind JavaScript.</td>
+            </tr>
+            <tr>
+              <td>Record alignment</td>
+              <td>650 ms, only after activation</td>
+              <td>Show the meaning of normalized and ordered records.</td>
+            </tr>
+            <tr>
+              <td>Chart draw</td>
+              <td>700 ms, one pass after a view change</td>
+              <td>
+                Help locate the data series; no numeric count-up or
+                interpolation between incompatible units.
+              </td>
+            </tr>
+            <tr>
+              <td>Controls</td>
+              <td>150–180 ms</td>
+              <td>Hover, focus, selection, and drag feedback.</td>
+            </tr>
+            <tr>
+              <td>Screen transition preview</td>
+              <td>550 ms on the explicit preview action</td>
+              <td>
+                Communicate navigation, not pretend to run a live analysis
+                pipeline.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Motion can be turned off from every screen. The OS reduced-motion
+        preference also disables CSS animation and transitions. Errors and
+        cautions do not flash or pulse. Charts have exact-value alternatives;
+        keyboard users can activate observations and open evidence.
+      </p>
+      <h2>Prototype boundaries</h2>
+      <p>
+        Examples use snapshots computed from the existing pipeline, so Raw and
+        Cleaned previews have different values, row counts, statistics, and
+        treatments. Uploaded files are checked for syntax locally; their
+        contents are not passed into a new dashboard pipeline in these
+        proposals. A visible warning states that the dashboard remains a
+        fictional-sample layout preview. No design has yet been applied to the
+        application.
+      </p>
+      <p>
+        All fonts are bundled with their SIL Open Font Licenses. There are no
+        third-party runtime font, analytics, image, or script requests. External
+        links are references only.
+      </p>
+      <h2>Verification</h2>
+      <p>
+        See <a href="checks/results.json">automated preview checks</a> for the
+        desktop/mobile walkthrough results and computed contrast ratios. Checks
+        cover the preview implementation, not full product accessibility
+        certification. Screenshots are linked from the proposal gallery.
+      </p>
+      <footer>
+        <a href="index.html">Return to the two design directions</a> · Approval
+        needed before production implementation, as requested.
+      </footer>
+    </main>
+  </body>
+</html>

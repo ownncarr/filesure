@@ -1,0 +1,9 @@
+node_modules/
+.next/
+*.tsbuildinfo
+.env*
+playwright-report/
+test-results/
+
+# Netlify local build state
+.netlify/

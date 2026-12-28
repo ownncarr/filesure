@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Margin · Dashboard | Filesure design proposal</title>
+    <meta
+      name="description"
+      content="Standalone Filesure design proposal. Original app remains unchanged."
+    />
+    <link rel="stylesheet" href="../shared/fonts.css" />
+    <link rel="stylesheet" href="../shared/proposal.css" />
+    <script defer src="../shared/data.js"></script>
+    <script defer src="../shared/prototype.js"></script>
+  </head>
+  <body data-direction="margin" data-screen="dashboard">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="review-bar">
+      <a href="../index.html">Design proposals</a
+      ><span
+        >B / Margin · Dashboard<span class="review-note">
+          · not the live application</span
+        ></span
+      ><a href="../ledger/dashboard.html">Compare Ledger</a>
+    </div>
+    <header class="product-head">
+      <a class="wordmark" href="welcome.html" aria-label="Filesure welcome"
+        ><span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i></span
+        ><span>filesure<span class="logo-period">.</span></span></a
+      ><span class="screen-position">03 / Dashboard</span
+      ><button class="motion-toggle" data-motion aria-pressed="true">
+        Motion on
+      </button>
+    </header>
+    <main id="main" class="dashboard-main">
+      <div class="dashboard-heading">
+        <div>
+          <a class="back-link" href="source.html">Change source</a>
+          <h1 id="dataset-title">Tarangini Packaging Private Limited</h1>
+          <p id="dataset-subtitle">19 source records · 16 inferred fields</p>
+        </div>
+        <div class="dashboard-actions">
+          <label class="dataset-label"
+            >Dataset<select
+              id="dataset-choice"
+              aria-label="Dataset"
+            ></select></label
+          ><button id="export-preview" class="secondary-button">
+            Export preview
+          </button>
+        </div>
+      </div>
+      <p id="uploaded-preview" class="uploaded-preview" hidden></p>
+      <div class="view-toolbar">
+        <div class="view-tabs" role="group" aria-label="Data mode">
+          <button data-mode="raw" aria-pressed="false">
+            Raw<span>As supplied</span></button
+          ><button data-mode="cleaned" aria-pressed="true">
+            Cleaned<span>Pipeline output</span>
+          </button>
+        </div>
+        <p id="mode-description">
+          Canonical units · selected versions · explicit gaps
+        </p>
+      </div>
+      <div class="warning-notice" role="note">
+        <span data-icon="warning"></span>
+        <div>
+          <strong id="warning-title"
+            >Possible unit mismatch in FY 2023–24.</strong
+          >
+          <p id="warning-description">
+            Reported amounts are retained, not silently changed.
+          </p>
+        </div>
+        <button data-inspect-warning>Why it matters</button>
+      </div>
+      <section class="key-figures" aria-label="Key figures">
+        <div>
+          <span id="latest-label">Latest revenue</span
+          ><strong id="latest-value">₹112.46M</strong
+          ><small id="latest-period">2024–25</small>
+        </div>
+        <div>
+          <span>Typical observation / median</span
+          ><strong id="median-value">₹20.65M</strong
+          ><small id="median-note">8 numeric observations · INR</small>
+        </div>
+        <div>
+          <span>Records in this view</span
+          ><strong id="active-records">17</strong
+          ><small id="records-note"
+            >2 repeated or superseded rows omitted</small
+          >
+        </div>
+        <div class="attention-figure">
+          <span>Visible cautions</span><strong id="caution-count">14</strong
+          ><small id="caution-note">Handled with visible uncertainty</small>
+        </div>
+      </section>
+      <div class="primary-reading">
+        <section class="chart-block primary-chart">
+          <div class="chart-heading">
+            <div>
+              <h2 id="main-chart-title">Revenue over time</h2>
+              <p id="main-chart-subtitle">
+                INR · observed values, not a forecast
+              </p>
+            </div>
+            <button
+              class="caution-button"
+              data-inspect-warning
+              aria-label="Inspect chart caution"
+            >
+              <span data-icon="warning"></span>Caution
+            </button>
+          </div>
+          <div class="chart-legend">
+            <span><i class="legend-line"></i>Observed value</span
+            ><span><i class="legend-line dashed"></i>Median</span
+            ><button id="show-values" class="text-button">
+              View exact values
+            </button>
+          </div>
+          <div id="main-plot" class="plot main-plot"></div>
+          <p class="chart-annotation" id="chart-story">
+            The anomaly stays in the picture, with its uncertainty explained.
+          </p>
+        </section>
+        <aside
+          class="reading-note"
+          aria-label="Interpretation and statistical context"
+        >
+          <p class="note-label">Read this before the numbers.</p>
+          <h2>The exception<br />is part of the story.</h2>
+          <p>
+            Safe formatting fixes don't make every figure certain. Unusual
+            values remain visible so a clean chart doesn't become a misleading
+            one.
+          </p>
+          <div class="reading-note-fact">
+            <span>What changed</span>
+            <p>
+              Units aligned. Repeated records counted once. Explicit revisions
+              selected.
+            </p>
+          </div>
+          <div class="reading-note-fact">
+            <span>What didn't</span>
+            <p>
+              Missing years stay empty. Suspected errors are never replaced by a
+              guess.
+            </p>
+          </div>
+          <a href="#handling" class="text-link"
+            >Inspect the complete handling log</a
+          >
+        </aside>
+      </div>
+      <div class="supporting-charts">
+        <section class="chart-block">
+          <div class="chart-heading">
+            <h2 id="distribution-title">Revenue distribution</h2>
+            <span class="chart-number">02</span>
+          </div>
+          <div id="histogram-plot" class="plot"></div>
+          <p id="distribution-insight" class="chart-annotation"></p>
+        </section>
+        <section class="chart-block">
+          <div class="chart-heading">
+            <h2 id="group-title">Records by form</h2>
+            <span class="chart-number">03</span>
+          </div>
+          <div id="group-plot" class="plot"></div>
+          <p id="group-insight" class="chart-annotation"></p>
+        </section>
+        <section class="chart-block">
+          <div class="chart-heading">
+            <h2 id="scatter-title">Revenue vs profit</h2>
+            <span class="chart-number">04</span>
+          </div>
+          <div id="scatter-plot" class="plot"></div>
+          <p id="scatter-insight" class="chart-annotation"></p>
+        </section>
+        <section class="chart-block">
+          <div class="chart-heading">
+            <h2 id="secondary-title">Profit over time</h2>
+            <span class="chart-number">05</span>
+          </div>
+          <div id="secondary-plot" class="plot"></div>
+          <p id="secondary-insight" class="chart-annotation"></p>
+        </section>
+      </div>
+      <section class="statistical-strip" aria-label="Statistical summary">
+        <div><span>Mean</span><strong id="evidence-mean"></strong></div>
+        <div><span>Median</span><strong id="evidence-median"></strong></div>
+        <div><span>Mode</span><strong id="evidence-mode"></strong></div>
+        <div>
+          <span>Population σ</span><strong id="evidence-stddev"></strong>
+        </div>
+        <div><span>IQR</span><strong id="evidence-iqr"></strong></div>
+        <div>
+          <span>Outlier flags</span><strong id="evidence-outliers"></strong>
+        </div>
+      </section>
+      <section id="handling" class="handling-section">
+        <div class="section-title">
+          <div>
+            <span class="section-index">The evidence</span>
+            <h2>Every issue. Every treatment.</h2>
+            <p>
+              A correction is explicit. An uncertainty is never disguised as a
+              fix.
+            </p>
+          </div>
+          <span id="audit-count"></span>
+        </div>
+        <div class="audit-toolbar">
+          <input
+            id="audit-search"
+            type="search"
+            placeholder="Find a field, issue, or treatment"
+            aria-label="Search handling log"
+          /><select id="audit-filter" aria-label="Filter treatments">
+            <option value="all">All treatments</option>
+            <option value="corrected">Corrected</option>
+            <option value="excluded">Excluded</option>
+            <option value="retained">Retained with caution</option>
+            <option value="gap">Explicit gaps</option></select
+          ><label
+            ><input id="attention-first" type="checkbox" checked />Uncertainty
+            first</label
+          >
+        </div>
+        <p class="table-hint">
+          Scroll the table to see treatments and before / after evidence.
+        </p>
+        <div
+          class="table-wrapper"
+          role="region"
+          aria-label="Scrollable handling table"
+          tabindex="0"
+        >
+          <table class="audit-table">
+            <thead>
+              <tr>
+                <th scope="col">Source</th>
+                <th scope="col">What we found</th>
+                <th scope="col">What we did</th>
+                <th scope="col">Outcome</th>
+                <th scope="col">Before / after</th>
+              </tr>
+            </thead>
+            <tbody id="audit-body"></tbody>
+          </table>
+        </div>
+      </section>
+      <dialog id="detail-dialog" aria-labelledby="dialog-title">
+        <div class="dialog-heading">
+          <h2 id="dialog-title">Chart evidence</h2>
+          <button id="dialog-close" aria-label="Close evidence">×</button>
+        </div>
+        <div id="dialog-content"></div>
+      </dialog>
+    </main>
+    <footer class="product-footer">
+      <span>Filesure / Margin</span
+      ><span>Design review · Fictional example figures</span
+      ><a href="../research.html">Design rationale & research</a>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,696 @@
+{
+  "name": "Parcel Atlas · Delivery operations",
+  "note": "Synthetic shipments and timings.",
+  "shipments": {
+    "package_068": {
+      "shipment_id": "PKG006",
+      "shipped_date": "2024-01-07",
+      "route": "Central",
+      "duration": 5,
+      "unit": "minutes",
+      "weight_kg": 6.2,
+      "distance_km": 88,
+      "status": "Delivered"
+    },
+    "package_067": {
+      "shipment_id": "PKG067",
+      "shipped_date": "2024-03-08",
+      "route": " East ",
+      "duration": 320,
+      "unit": "seconds",
+      "weight_kg": 4.1,
+      "distance_km": 168,
+      "status": "delivered"
+    },
+    "package_066": {
+      "shipment_id": "PKG066",
+      "shipped_date": "2024-03-07",
+      "route": "Central",
+      "duration": 5,
+      "unit": "minutes",
+      "weight_kg": 3.4,
+      "distance_km": 160,
+      "status": "Delivered"
+    },
+    "package_065": {
+      "shipment_id": "PKG065",
+      "shipped_date": "2024-03-06",
+      "route": "west",
+      "duration": 280,
+      "unit": "seconds",
+      "weight_kg": 2.7,
+      "distance_km": 152,
+      "status": "In transit"
+    },
+    "package_064": {
+      "shipment_id": "PKG064",
+      "shipped_date": "2024-03-05",
+      "route": "West",
+      "duration": 260,
+      "unit": "seconds",
+      "weight_kg": 2,
+      "distance_km": 144,
+      "status": "delivered"
+    },
+    "package_063": {
+      "shipment_id": "PKG063",
+      "shipped_date": "2024-03-04",
+      "route": " East ",
+      "duration": "4.0",
+      "unit": "minutes",
+      "weight_kg": "6.9",
+      "distance_km": "136",
+      "status": "Delivered"
+    },
+    "package_062": {
+      "shipment_id": "PKG062",
+      "shipped_date": "2024-03-03",
+      "route": "Central",
+      "duration": 220,
+      "unit": "seconds",
+      "weight_kg": 6.2,
+      "distance_km": 128,
+      "status": "In transit"
+    },
+    "package_061": {
+      "shipment_id": "PKG061",
+      "shipped_date": "2024-03-02",
+      "route": "west",
+      "duration": 200,
+      "unit": "seconds",
+      "weight_kg": 5.5,
+      "distance_km": 120,
+      "status": "delivered"
+    },
+    "package_060": {
+      "shipment_id": "PKG060",
+      "shipped_date": "2024-03-01",
+      "route": "West",
+      "duration": 3,
+      "unit": "minutes",
+      "weight_kg": 4.8,
+      "distance_km": 112,
+      "status": "Delivered"
+    },
+    "package_059": {
+      "shipment_id": "PKG059",
+      "shipped_date": "2024-02-29",
+      "route": " East ",
+      "duration": 460,
+      "unit": "seconds",
+      "weight_kg": 4.1,
+      "distance_km": 104,
+      "status": "In transit"
+    },
+    "package_058": {
+      "shipment_id": "PKG058",
+      "shipped_date": "2024-02-28",
+      "route": "Central",
+      "duration": 440,
+      "unit": "seconds",
+      "weight_kg": 3.4,
+      "distance_km": 96,
+      "status": "delivered"
+    },
+    "package_057": {
+      "shipment_id": "PKG057",
+      "shipped_date": "2024-02-27",
+      "route": "west",
+      "duration": 7,
+      "unit": "minutes",
+      "weight_kg": 2.7,
+      "distance_km": 88,
+      "status": "Delivered"
+    },
+    "package_056": {
+      "shipment_id": "PKG056",
+      "shipped_date": "2024-02-26",
+      "route": "West",
+      "duration": "400",
+      "unit": "seconds",
+      "weight_kg": "2.0",
+      "distance_km": "80",
+      "status": "In transit"
+    },
+    "package_055": {
+      "shipment_id": "PKG055",
+      "shipped_date": "2024-02-25",
+      "route": " East ",
+      "duration": 380,
+      "unit": "seconds",
+      "weight_kg": 6.9,
+      "distance_km": 72,
+      "status": "delivered"
+    },
+    "package_054": {
+      "shipment_id": "PKG054",
+      "shipped_date": "2024-02-24",
+      "route": "Central",
+      "duration": "6.0",
+      "unit": "minutes",
+      "weight_kg": "6.2",
+      "distance_km": "64",
+      "status": "Delivered"
+    },
+    "package_053": {
+      "shipment_id": "PKG053",
+      "shipped_date": "2024-02-23",
+      "route": "west",
+      "duration": 340,
+      "unit": "seconds",
+      "weight_kg": 5.5,
+      "distance_km": 56,
+      "status": "In transit"
+    },
+    "package_052": {
+      "shipment_id": "PKG052",
+      "shipped_date": "2024-02-22",
+      "route": "West",
+      "duration": 320,
+      "unit": "seconds",
+      "weight_kg": 4.8,
+      "distance_km": 48,
+      "status": "delivered"
+    },
+    "package_051": {
+      "shipment_id": "PKG051",
+      "shipped_date": "2024-02-21",
+      "route": " East ",
+      "duration": null,
+      "unit": "minutes",
+      "weight_kg": null,
+      "distance_km": null,
+      "status": "Delivered"
+    },
+    "package_050": {
+      "shipment_id": "PKG050",
+      "shipped_date": "2024-02-20",
+      "route": "Central",
+      "duration": 280,
+      "unit": "seconds",
+      "weight_kg": 3.4,
+      "distance_km": 168,
+      "status": "In transit"
+    },
+    "package_049": {
+      "shipment_id": "PKG049",
+      "shipped_date": "2024-02-19",
+      "route": "west",
+      "duration": "260",
+      "unit": "seconds",
+      "weight_kg": "2.7",
+      "distance_km": "160",
+      "status": "delivered"
+    },
+    "package_048": {
+      "shipment_id": "PKG048",
+      "shipped_date": "2024-02-18",
+      "route": "West",
+      "duration": 4,
+      "unit": "minutes",
+      "weight_kg": 2,
+      "distance_km": 152,
+      "status": "Delivered"
+    },
+    "package_047": {
+      "shipment_id": "PKG047",
+      "shipped_date": "2024-02-17",
+      "route": " East ",
+      "duration": 220,
+      "unit": "seconds",
+      "weight_kg": 6.9,
+      "distance_km": 144,
+      "status": "In transit"
+    },
+    "package_046": {
+      "shipment_id": "PKG046",
+      "shipped_date": "2024-02-16",
+      "route": "Central",
+      "duration": 200,
+      "unit": "seconds",
+      "weight_kg": 6.2,
+      "distance_km": 136,
+      "status": "delivered"
+    },
+    "package_045": {
+      "shipment_id": "PKG045",
+      "shipped_date": "2024-02-15",
+      "route": "west",
+      "duration": "timeout",
+      "unit": "minutes",
+      "weight_kg": "5.5",
+      "distance_km": "128",
+      "status": "Delivered"
+    },
+    "package_044": {
+      "shipment_id": "PKG044",
+      "shipped_date": "2024-02-14",
+      "route": "West",
+      "duration": 460,
+      "unit": "seconds",
+      "weight_kg": 4.8,
+      "distance_km": 120,
+      "status": "In transit"
+    },
+    "package_043": {
+      "shipment_id": "PKG043",
+      "shipped_date": "2024-02-13",
+      "route": " East ",
+      "duration": 440,
+      "unit": "seconds",
+      "weight_kg": 4.1,
+      "distance_km": 112,
+      "status": "delivered"
+    },
+    "package_042": {
+      "shipment_id": "PKG042",
+      "shipped_date": "2024-02-12",
+      "route": "Central",
+      "duration": "7.0",
+      "unit": "minutes",
+      "weight_kg": "3.4",
+      "distance_km": "104",
+      "status": "Delivered"
+    },
+    "package_041": {
+      "shipment_id": "PKG041",
+      "shipped_date": "2024-02-11",
+      "route": "west",
+      "duration": 400,
+      "unit": "seconds",
+      "weight_kg": 2.7,
+      "distance_km": 96,
+      "status": "In transit"
+    },
+    "package_040": {
+      "shipment_id": "PKG040",
+      "shipped_date": "2024-02-10",
+      "route": "West",
+      "duration": 380,
+      "unit": "seconds",
+      "weight_kg": 2,
+      "distance_km": 88,
+      "status": "delivered"
+    },
+    "package_039": {
+      "shipment_id": "PKG039",
+      "shipped_date": "2024-02-09",
+      "route": " East ",
+      "duration": 6,
+      "unit": "minutes",
+      "weight_kg": 6.9,
+      "distance_km": 80,
+      "status": "Delivered"
+    },
+    "package_038": {
+      "shipment_id": "PKG038",
+      "shipped_date": "2024-02-08",
+      "route": "Central",
+      "duration": 340,
+      "unit": "seconds",
+      "weight_kg": 6.2,
+      "distance_km": 72,
+      "status": "In transit"
+    },
+    "package_037": {
+      "shipment_id": "PKG037",
+      "shipped_date": "2024-02-07",
+      "route": "west",
+      "duration": 320,
+      "unit": "seconds",
+      "weight_kg": 5.5,
+      "distance_km": 64,
+      "status": "delivered"
+    },
+    "package_036": {
+      "shipment_id": "PKG036",
+      "shipped_date": "2024-02-06",
+      "route": "West",
+      "duration": "5.0",
+      "unit": "minutes",
+      "weight_kg": "4.8",
+      "distance_km": "56",
+      "status": "Delivered"
+    },
+    "package_035": {
+      "shipment_id": "PKG035",
+      "shipped_date": "2024-02-05",
+      "route": " East ",
+      "duration": "280",
+      "unit": "seconds",
+      "weight_kg": "4.1",
+      "distance_km": "48",
+      "status": "In transit"
+    },
+    "package_034": {
+      "shipment_id": "PKG034",
+      "shipped_date": "2024-02-04",
+      "route": "Central",
+      "duration": null,
+      "unit": "seconds",
+      "weight_kg": null,
+      "distance_km": null,
+      "status": "delivered"
+    },
+    "package_033": {
+      "shipment_id": "PKG033",
+      "shipped_date": "2024-02-03",
+      "route": "west",
+      "duration": 4,
+      "unit": "minutes",
+      "weight_kg": 2.7,
+      "distance_km": 168,
+      "status": "Delivered"
+    },
+    "package_032": {
+      "shipment_id": "PKG032",
+      "shipped_date": "2024-02-02",
+      "route": "West",
+      "duration": 220,
+      "unit": "seconds",
+      "weight_kg": 2,
+      "distance_km": 160,
+      "status": "In transit"
+    },
+    "package_031": {
+      "shipment_id": "PKG031",
+      "shipped_date": "2024-02-01",
+      "route": " East ",
+      "duration": 200,
+      "unit": "seconds",
+      "weight_kg": 6.9,
+      "distance_km": 152,
+      "status": "delivered"
+    },
+    "package_030": {
+      "shipment_id": "PKG030",
+      "shipped_date": "2024-01-31",
+      "route": "Central",
+      "duration": 90000,
+      "unit": "minutes",
+      "weight_kg": 6.2,
+      "distance_km": 144,
+      "status": "Delivered"
+    },
+    "package_029": {
+      "shipment_id": "PKG029",
+      "shipped_date": "2024-01-30",
+      "route": "west",
+      "duration": 460,
+      "unit": "seconds",
+      "weight_kg": 5.5,
+      "distance_km": 136,
+      "status": "In transit"
+    },
+    "package_028": {
+      "shipment_id": "PKG028",
+      "shipped_date": "2024-01-29",
+      "route": "West",
+      "duration": "440",
+      "unit": "seconds",
+      "weight_kg": "4.8",
+      "distance_km": "128",
+      "status": "delivered"
+    },
+    "package_027": {
+      "shipment_id": "PKG027",
+      "shipped_date": "2024-01-28",
+      "route": " East ",
+      "duration": "7.0",
+      "unit": "minutes",
+      "weight_kg": "4.1",
+      "distance_km": "120",
+      "status": "Delivered"
+    },
+    "package_026": {
+      "shipment_id": "PKG026",
+      "shipped_date": "2024-01-27",
+      "route": "Central",
+      "duration": 400,
+      "unit": "seconds",
+      "weight_kg": 3.4,
+      "distance_km": 112,
+      "status": "In transit"
+    },
+    "package_025": {
+      "shipment_id": "PKG025",
+      "shipped_date": "2024-01-26",
+      "route": "west",
+      "duration": 380,
+      "unit": "seconds",
+      "weight_kg": 2.7,
+      "distance_km": 104,
+      "status": "delivered"
+    },
+    "package_024": {
+      "shipment_id": "PKG024",
+      "shipped_date": "2024-01-25",
+      "route": "West",
+      "duration": 6,
+      "unit": "minutes",
+      "weight_kg": 2,
+      "distance_km": 96,
+      "status": "Delivered"
+    },
+    "package_023": {
+      "shipment_id": "PKG023",
+      "shipped_date": "2024-01-24",
+      "route": " East ",
+      "duration": 340,
+      "unit": "seconds",
+      "weight_kg": 6.9,
+      "distance_km": 88,
+      "status": "In transit"
+    },
+    "package_022": {
+      "shipment_id": "PKG022",
+      "shipped_date": "2024-01-23",
+      "route": "Central",
+      "duration": 320,
+      "unit": "seconds",
+      "weight_kg": 6.2,
+      "distance_km": 80,
+      "status": "delivered"
+    },
+    "package_021": {
+      "shipment_id": "PKG021",
+      "shipped_date": "2024-01-22",
+      "route": "west",
+      "duration": "5.0",
+      "unit": "minutes",
+      "weight_kg": "5.5",
+      "distance_km": "72",
+      "status": "Delivered"
+    },
+    "package_020": {
+      "shipment_id": "PKG020",
+      "shipped_date": "2024-00-20",
+      "route": "West",
+      "duration": 280,
+      "unit": "seconds",
+      "weight_kg": 4.8,
+      "distance_km": 64,
+      "status": "In transit"
+    },
+    "package_019": {
+      "shipment_id": "PKG019",
+      "shipped_date": "2024-01-20",
+      "route": " East ",
+      "duration": 260,
+      "unit": "seconds",
+      "weight_kg": 4.1,
+      "distance_km": 56,
+      "status": "delivered"
+    },
+    "package_018": {
+      "shipment_id": "PKG018",
+      "shipped_date": "2024-01-19",
+      "route": "Central",
+      "duration": "4.0",
+      "unit": "minutes",
+      "weight_kg": "3.4",
+      "distance_km": "48",
+      "status": "Delivered"
+    },
+    "package_017": {
+      "shipment_id": "PKG017",
+      "shipped_date": "2024-01-18",
+      "route": "west",
+      "duration": null,
+      "unit": "seconds",
+      "weight_kg": null,
+      "distance_km": null,
+      "status": "In transit"
+    },
+    "package_016": {
+      "shipment_id": "PKG016",
+      "shipped_date": "2024-01-17",
+      "route": "West",
+      "duration": 200,
+      "unit": "seconds",
+      "weight_kg": 2,
+      "distance_km": 168,
+      "status": "delivered"
+    },
+    "package_015": {
+      "shipment_id": "PKG015",
+      "shipped_date": "2024-01-16",
+      "route": " East ",
+      "duration": 3,
+      "unit": "minutes",
+      "weight_kg": 6.9,
+      "distance_km": 160,
+      "status": "Delivered"
+    },
+    "package_014": {
+      "shipment_id": "PKG014",
+      "shipped_date": "2024-01-15",
+      "route": "Central",
+      "duration": "460",
+      "unit": "seconds",
+      "weight_kg": "6.2",
+      "distance_km": "152",
+      "status": "In transit"
+    },
+    "package_013": {
+      "shipment_id": "PKG013",
+      "shipped_date": "2024-01-14",
+      "route": "west",
+      "duration": 440,
+      "unit": "seconds",
+      "weight_kg": 5.5,
+      "distance_km": 144,
+      "status": "delivered"
+    },
+    "package_012": {
+      "shipment_id": "PKG012",
+      "shipped_date": "2024-01-13",
+      "route": "West",
+      "duration": 7,
+      "unit": "minutes",
+      "weight_kg": 4.8,
+      "distance_km": 136,
+      "status": "Delivered"
+    },
+    "package_011": {
+      "shipment_id": "PKG011",
+      "shipped_date": "2024-01-12",
+      "route": " East ",
+      "duration": 400,
+      "unit": "seconds",
+      "weight_kg": 4.1,
+      "distance_km": 128,
+      "status": "In transit"
+    },
+    "package_010": {
+      "shipment_id": "PKG010",
+      "shipped_date": "2024-01-11",
+      "route": "Central",
+      "duration": 380,
+      "unit": "seconds",
+      "weight_kg": 3.4,
+      "distance_km": 120,
+      "status": "delivered"
+    },
+    "package_009": {
+      "shipment_id": "PKG009",
+      "shipped_date": "2024-01-10",
+      "route": "west",
+      "duration": "6.0",
+      "unit": "minutes",
+      "weight_kg": "2.7",
+      "distance_km": "112",
+      "status": "Delivered"
+    },
+    "package_008": {
+      "shipment_id": "PKG008",
+      "shipped_date": "2024-01-09",
+      "route": "West",
+      "duration": 340,
+      "unit": "seconds",
+      "weight_kg": 2,
+      "distance_km": 104,
+      "status": "In transit"
+    },
+    "package_007": {
+      "shipment_id": "PKG007",
+      "shipped_date": "2024-01-08",
+      "route": " East ",
+      "duration": "320",
+      "unit": "seconds",
+      "weight_kg": "6.9",
+      "distance_km": "96",
+      "status": "delivered"
+    },
+    "package_006": {
+      "shipment_id": "PKG006",
+      "shipped_date": "2024-01-07",
+      "route": "Central",
+      "duration": 5,
+      "unit": "minutes",
+      "weight_kg": 6.2,
+      "distance_km": 88,
+      "status": "Delivered"
+    },
+    "package_005": {
+      "shipment_id": "PKG005",
+      "shipped_date": "2024-01-06",
+      "route": "west",
+      "duration": 280,
+      "unit": "seconds",
+      "weight_kg": 5.5,
+      "distance_km": 80,
+      "status": "In transit"
+    },
+    "package_004": {
+      "shipment_id": "PKG004",
+      "shipped_date": "2024-01-05",
+      "route": "West",
+      "duration": 260,
+      "unit": "seconds",
+      "weight_kg": 4.8,
+      "distance_km": 72,
+      "status": "delivered"
+    },
+    "package_003": {
+      "shipment_id": "PKG003",
+      "shipped_date": "2024-01-04",
+      "route": " East ",
+      "duration": 4,
+      "unit": "minutes",
+      "weight_kg": 4.1,
+      "distance_km": 64,
+      "status": "Delivered"
+    },
+    "package_002": {
+      "shipment_id": "PKG002",
+      "shipped_date": "2024-01-03",
+      "route": "Central",
+      "duration": 220,
+      "unit": "seconds",
+      "weight_kg": 3.4,
+      "distance_km": 56,
+      "status": "In transit"
+    },
+    "package_001": {
+      "shipment_id": "PKG001",
+      "shipped_date": "2024-01-02",
+      "route": "west",
+      "duration": 200,
+      "unit": "seconds",
+      "weight_kg": 2.7,
+      "distance_km": 48,
+      "status": "delivered"
+    },
+    "package_000": {
+      "shipment_id": "PKG000",
+      "shipped_date": "2024-01-01",
+      "route": "West",
+      "duration": "3.0",
+      "unit": "minutes",
+      "weight_kg": "2.0",
+      "distance_km": "40",
+      "status": "Delivered"
+    }
+  }
+}
