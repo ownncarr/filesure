@@ -277,3 +277,11 @@ test("filing domain rules compose with generic currency/date/case normalization"
   assert.equal(r.records[0].clean.filed, "2024-10-29");
   assert.ok(r.actions.some((a) => a.code === "form_name"));
 });
+
+test("real pipeline progress emits ordered stages without changing the analysis", () => {
+  const stages: number[] = [];
+  const input = demos[0].data;
+  const report = analyzeAdaptive(input, undefined, (step) => stages.push(step));
+  assert.deepEqual(stages, [0, 1, 2, 3, 4, 5, 6, 7]);
+  assert.deepEqual(report, analyzeAdaptive(input));
+});

@@ -12,7 +12,7 @@ import {
   type AdaptiveReport,
   type Mode,
 } from "@/lib/adaptive";
-type Dataset = {
+export type Dataset = {
   source: unknown;
   filename: string;
   exampleId: string;
@@ -29,6 +29,7 @@ type Workspace = {
     exampleId?: string,
     collection?: string,
   ) => void;
+  acceptAnalysis: (dataset: Dataset) => void;
   mode: Mode;
   setMode: (mode: Mode) => void;
   motionEnabled: boolean;
@@ -90,6 +91,30 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     document.documentElement.dataset.motion = motionEnabled ? "on" : "off";
   }, [motionEnabled]);
+  const acceptAnalysis = useCallback((next: Dataset) => {
+    setDataset(next);
+    setRestoreError("");
+    try {
+      sessionStorage.setItem(
+        DATA_KEY,
+        JSON.stringify({
+          version: 1,
+          source: next.source,
+          filename: next.filename,
+          exampleId: next.exampleId,
+          collection: next.report.collection,
+        }),
+      );
+      setStorageNote("");
+    } catch {
+      try {
+        sessionStorage.removeItem(DATA_KEY);
+      } catch {}
+      setStorageNote(
+        "This analysis is available in this tab, but browser storage could not save it for refresh. Export your data before leaving.",
+      );
+    }
+  }, []);
   const loadDataset = useCallback(
     (
       source: unknown,
@@ -98,30 +123,9 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
       collection?: string,
     ) => {
       const report = analyzeAdaptive(source, collection);
-      setDataset({ source, filename, exampleId, report });
-      setRestoreError("");
-      try {
-        sessionStorage.setItem(
-          DATA_KEY,
-          JSON.stringify({
-            version: 1,
-            source,
-            filename,
-            exampleId,
-            collection: report.collection,
-          }),
-        );
-        setStorageNote("");
-      } catch {
-        try {
-          sessionStorage.removeItem(DATA_KEY);
-        } catch {}
-        setStorageNote(
-          "This analysis is available in this tab, but browser storage could not save it for refresh. Export your data before leaving.",
-        );
-      }
+      acceptAnalysis({ source, filename, exampleId, report });
     },
-    [],
+    [acceptAnalysis],
   );
   const setMode = useCallback((next: Mode) => {
     setModeState(next);
@@ -145,6 +149,7 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
         restoreError,
         storageNote,
         loadDataset,
+        acceptAnalysis,
         mode,
         setMode,
         motionEnabled,

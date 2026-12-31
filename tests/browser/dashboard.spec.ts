@@ -381,3 +381,103 @@ test("statistical context explains the data and keeps exact figures available as
     await page.evaluate(() => document.documentElement.scrollWidth),
   ).toBeLessThanOrEqual(390);
 });
+
+test("upload feedback reflects real file validation and shows the success state", async ({
+  page,
+}) => {
+  await page.goto("/source");
+  await page
+    .getByLabel("Import JSON file")
+    .setInputFiles({
+      name: "animation.json",
+      mimeType: "application/json",
+      buffer: Buffer.from(
+        JSON.stringify({ records: [{ id: "A", value: 42 }] }),
+      ),
+    });
+  await expect(page.locator(".dropzone")).toHaveAttribute(
+    "data-upload-state",
+    "ready",
+  );
+  await expect(page.locator(".upload-success-note")).toContainText(
+    "Valid JSON",
+  );
+  await expect(page.locator(".upload-glyph")).toHaveClass(/glyph-ready/);
+  await page
+    .getByLabel("Import JSON file")
+    .setInputFiles({
+      name: "bad.json",
+      mimeType: "application/json",
+      buffer: Buffer.from("{bad"),
+    });
+  await expect(page.locator(".dropzone")).toHaveAttribute(
+    "data-upload-state",
+    "error",
+  );
+  await expect(page.getByRole("alert", { name: "Import error" })).toContainText(
+    "invalid JSON",
+  );
+  await expect(
+    page.getByRole("button", { name: "Build dashboard", exact: true }),
+  ).toBeDisabled();
+});
+
+test("build feedback follows worker milestones and cancellation never replaces the dataset", async ({
+  page,
+}) => {
+  await page.goto("/source");
+  await page
+    .getByRole("button", { name: "Build dashboard", exact: true })
+    .click();
+  const building = page.getByRole("dialog", {
+    name: "Making sense of your records.",
+  });
+  await expect(building).toBeVisible();
+  await page.getByRole("button", { name: "Cancel dashboard build" }).click();
+  await expect(page.getByRole("dialog")).toHaveCount(0);
+  await expect(page).toHaveURL(/\/source$/);
+  expect(
+    await page.evaluate(() => sessionStorage.getItem("filesure.workspace.v1")),
+  ).toBeNull();
+  await page
+    .getByRole("button", { name: "Build dashboard", exact: true })
+    .click();
+  await expect(page.getByRole("dialog")).toBeVisible();
+  await expect(
+    page.getByRole("dialog").getByRole("progressbar"),
+  ).toHaveAttribute("aria-valuemax", "8");
+  await expect(page).toHaveURL(/\/dashboard$/);
+  await expect(page.getByTestId("observation-count")).toHaveText(/^17/);
+});
+
+test("background analysis failures close feedback and never open a sample dashboard", async ({
+  page,
+}) => {
+  await page.goto("/source");
+  const source = {
+    records: [
+      Object.fromEntries(
+        Array.from({ length: 251 }, (_, i) => [`field_${i}`, i]),
+      ),
+    ],
+  };
+  await page
+    .getByLabel("Import JSON file")
+    .setInputFiles({
+      name: "too-wide.json",
+      mimeType: "application/json",
+      buffer: Buffer.from(JSON.stringify(source)),
+    });
+  await expect(page.getByText("Valid JSON", { exact: false })).toBeVisible();
+  await page
+    .getByRole("button", { name: "Build dashboard", exact: true })
+    .click();
+  await expect(page.getByRole("alert", { name: "Import error" })).toContainText(
+    "250 flattened fields",
+  );
+  await expect(page.getByRole("dialog")).toHaveCount(0);
+  await expect(page).toHaveURL(/\/source$/);
+  expect(
+    await page.evaluate(() => sessionStorage.getItem("filesure.workspace.v1")),
+  ).toBeNull();
+});

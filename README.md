@@ -45,6 +45,8 @@ The selected JSON and collection are saved in **sessionStorage** for same-tab re
 
 Motion respects the OS reduced-motion preference. Animations support the welcome interaction, screen orientation, charts, and dialogs; numerical values do not count up or interpolate between incompatible units. The earlier HTML proposals remain in `design-proposals/` as design review artifacts, separate from the working application.
 
+The source screen animates drag-and-drop, actual local file-read progress, validation, and success/error feedback. Dashboard builds run in a Web Worker so the interface stays responsive. The build dialog follows eight real pipeline milestones, supports cancellation without replacing the current workspace, and briefly confirms completion before opening the charts. This completion transition is skipped for reduced motion; progress does not use simulated timers.
+
 ## Raw and Cleaned modes
 
 **Raw** uses original JSON values for every dataset chart, statistic, category, insight, and query. No numeric-string coercion, unit conversion, deduplication, or version selection is applied to raw values. Numeric plots accept only actual finite JSON numbers; numeric text stays text and appears in coverage/type diagnostics and record evidence. A chronological display index is inferred without rewriting source values. Nested fields are flattened and columnar arrays aligned structurally for visualization; the exact source document is always retained in exports.

@@ -1476,3 +1476,648 @@ html[data-motion="off"] *::after {
     font-size: 23px;
   }
 }
+
+/* State-led motion: file reading, validated source, actual analysis, and handoff. */
+.upload-glyph {
+  width: 96px;
+  height: 96px;
+  margin: 0 auto 14px;
+  color: var(--accent);
+  position: relative;
+  flex-shrink: 0;
+}
+.upload-glyph svg {
+  height: 100%;
+  width: 100%;
+  overflow: visible;
+}
+.upload-sheet path {
+  fill: var(--surface);
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.upload-sheet .document-line {
+  fill: none;
+  stroke: var(--muted);
+  opacity: 0.55;
+}
+.sheet-back {
+  opacity: 0.28;
+  transform: rotate(6deg);
+  transform-origin: 50px 75px;
+  transition: transform 0.25s ease;
+}
+.sheet-front {
+  transform-origin: 50px 75px;
+  transition: transform 0.25s ease;
+}
+.upload-arrow {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0;
+  transition: opacity 0.18s ease;
+}
+.upload-scan {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 2;
+  opacity: 0;
+}
+.upload-success,
+.upload-failure {
+  opacity: 0;
+  transform: scale(0.65);
+  transform-origin: 76px 76px;
+}
+.upload-success circle {
+  fill: var(--accent);
+  stroke: var(--surface);
+  stroke-width: 4;
+}
+.upload-success path {
+  fill: none;
+  stroke: white;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.upload-failure circle {
+  fill: var(--error);
+  stroke: var(--surface);
+  stroke-width: 4;
+}
+.upload-failure path {
+  fill: none;
+  stroke: white;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+}
+.glyph-dragging .sheet-back {
+  transform: translate(7px, -6px) rotate(11deg);
+}
+.glyph-dragging .sheet-front {
+  transform: translateY(-5px) rotate(-4deg);
+}
+.glyph-dragging .document-line {
+  opacity: 0;
+}
+.glyph-dragging .upload-arrow {
+  opacity: 1;
+  animation: upload-invitation 0.9s ease-in-out infinite;
+}
+.glyph-reading .upload-scan,
+.glyph-validating .upload-scan {
+  opacity: 1;
+  animation: document-scan 1.15s ease-in-out infinite;
+}
+.glyph-reading .sheet-front,
+.glyph-validating .sheet-front {
+  transform: translateY(-3px);
+}
+.glyph-ready .upload-success {
+  opacity: 1;
+  transform: scale(1);
+  animation: stamp-arrive 0.32s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.glyph-ready .upload-success path {
+  stroke-dasharray: 30;
+  animation: check-draw 0.35s ease-out;
+}
+.glyph-ready .sheet-front {
+  animation: paper-settle 0.3s ease-out;
+}
+.glyph-error .upload-failure {
+  opacity: 1;
+  transform: scale(1);
+  animation: stamp-arrive 0.22s ease-out;
+}
+.dropzone.upload-failed {
+  color: var(--ink);
+  border: 1px solid var(--error);
+  background: #fff7f5;
+  margin-top: 22px;
+  display: flex;
+  padding: 25px;
+}
+.dropzone.upload-ready {
+  border-style: solid;
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 3%, var(--surface));
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease;
+}
+.dropzone {
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+.dropzone.drag-over {
+  background: #f9ece5 !important;
+  border-style: solid !important;
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+.file-read-feedback {
+  width: min(280px, 100%);
+  margin-top: 18px;
+}
+.file-read-progress {
+  height: 3px;
+  background: var(--line);
+  overflow: hidden;
+}
+.file-read-progress > span {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+  transition: width 0.18s linear;
+}
+.file-read-progress.indeterminate > span {
+  animation: file-reading 1s ease-in-out infinite;
+}
+.dropzone .file-read-feedback > p {
+  font-size: 11px;
+  margin: 9px 0 0;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.dropzone .upload-success-note {
+  animation: confirmed-source 0.3s ease-out;
+}
+.selection-summary {
+  animation: selection-change 0.22s ease-out;
+}
+.example-row .example-marker {
+  transition:
+    border-width 0.16s ease,
+    border-color 0.16s ease,
+    transform 0.16s ease;
+}
+.example-row:has(input:checked) .example-marker {
+  animation: selection-mark 0.22s ease-out;
+}
+.source-main .source-confirmation button.primary-button {
+  transition:
+    background 0.16s ease,
+    box-shadow 0.16s ease,
+    transform 0.16s ease;
+}
+.source-main .source-confirmation button.primary-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 0 #25293615;
+}
+.source-main .source-confirmation button.primary-button:active:not(:disabled) {
+  transform: translateY(0);
+}
+.build-feedback {
+  width: min(650px, calc(100vw - 32px));
+  margin: auto;
+  padding: 25px 30px 23px;
+  max-height: 90svh;
+  overflow: auto;
+  border: 1px solid var(--ink);
+  background: var(--surface);
+  border-radius: var(--radius);
+  color: var(--ink);
+  animation: build-enter 0.24s ease-out;
+}
+.build-feedback::backdrop {
+  background: #25293688;
+  backdrop-filter: blur(3px);
+  animation: build-backdrop 0.2s ease-out;
+}
+.build-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  color: var(--muted);
+  font-size: 12px;
+}
+.build-toolbar > button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+}
+.build-illustration {
+  max-width: 420px;
+  width: 100%;
+  margin: 9px auto 7px;
+}
+.build-illustration svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+.build-document path {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.build-document path:first-child {
+  fill: var(--surface);
+}
+.build-connector {
+  fill: none;
+  stroke: var(--line);
+  stroke-dasharray: 3 6;
+  stroke-width: 1.4;
+}
+.build-packets rect {
+  fill: var(--accent);
+  opacity: 0.4;
+}
+.build-running .build-packets rect {
+  animation: record-flow 1.35s ease-in-out infinite;
+}
+.build-packets rect:nth-child(2) {
+  animation-delay: 0.2s;
+}
+.build-packets rect:nth-child(3) {
+  animation-delay: 0.4s;
+}
+.build-chart > path {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 1.6;
+}
+.build-bar {
+  fill: var(--chart-soft);
+  transform-box: fill-box;
+  transform-origin: bottom;
+}
+.build-running .build-bar {
+  animation: chart-form 1.35s ease-in-out infinite;
+}
+.build-running .bar-two {
+  animation-delay: 0.15s;
+}
+.build-running .bar-three {
+  animation-delay: 0.3s;
+}
+.build-complete-check {
+  opacity: 0;
+  transform: scale(0.8);
+  transform-origin: 210px 70px;
+}
+.build-complete-check circle {
+  fill: var(--accent);
+  stroke: var(--surface);
+  stroke-width: 6;
+}
+.build-complete-check path {
+  fill: none;
+  stroke: white;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.build-ready .build-complete-check {
+  opacity: 1;
+  transform: scale(1);
+  animation: build-check 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.build-ready .build-packets {
+  opacity: 0;
+}
+.build-ready .build-connector {
+  opacity: 0.3;
+}
+.build-ready .build-bar {
+  fill: var(--accent);
+  transition: fill 0.2s ease;
+}
+.build-feedback > h2 {
+  font-family: var(--display);
+  font-size: 31px;
+  font-weight: 400;
+  letter-spacing: -0.5px;
+  line-height: 1.2;
+  margin: 0;
+}
+.build-description {
+  font-size: 14px;
+  line-height: 1.75;
+  color: var(--muted);
+  min-height: 49px;
+  margin: 12px 0 16px;
+}
+.build-progress {
+  height: 4px;
+  background: var(--line);
+  overflow: hidden;
+  margin: 0 0 19px;
+}
+.build-progress > span {
+  height: 100%;
+  display: block;
+  background: var(--accent);
+  transition: width 0.22s ease-out;
+}
+.build-stages {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 11px 20px;
+}
+.build-stages > li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--muted);
+  min-width: 0;
+}
+.stage-marker {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 21px;
+  height: 21px;
+  border: 1px solid var(--line);
+  font-size: 9px;
+  font-family: var(--mono);
+}
+.stage-done .stage-marker {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: white;
+  animation: stage-finish 0.18s ease-out;
+}
+.build-stages > li.stage-active {
+  color: var(--ink);
+  font-weight: 500;
+}
+.stage-active .stage-marker {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+.stage-activity {
+  height: 5px;
+  width: 5px;
+  border-radius: 50%;
+  background: var(--accent);
+  animation: stage-pulse 0.9s ease-in-out infinite;
+  flex-shrink: 0;
+}
+.build-stages > li.stage-waiting {
+  color: #6d6a70;
+}
+.build-footer {
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+  margin-top: 21px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  color: var(--muted);
+  font-size: 11px;
+}
+.build-footer button {
+  font-size: 12px;
+}
+.dashboard-main .dashboard-heading {
+  animation: arrive 0.45s ease-out;
+}
+.chart-card {
+  animation: chart-enter 0.35s ease-out;
+}
+.charts-grid .chart-card:nth-child(2n) {
+  animation-delay: 0.06s;
+}
+.charts-grid .chart-card:nth-child(2n + 1) {
+  animation-delay: 0.02s;
+}
+@keyframes upload-invitation {
+  0%,
+  100% {
+    transform: translateY(2px);
+  }
+  50% {
+    transform: translateY(-3px);
+  }
+}
+@keyframes document-scan {
+  0%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.4;
+  }
+  50% {
+    transform: translateY(29px);
+    opacity: 1;
+  }
+}
+@keyframes stamp-arrive {
+  0% {
+    transform: scale(0.65);
+    opacity: 0;
+  }
+  70% {
+    transform: scale(1.07);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+@keyframes check-draw {
+  from {
+    stroke-dashoffset: 30;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes paper-settle {
+  from {
+    transform: translateY(-4px);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+@keyframes file-reading {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(380%);
+  }
+}
+@keyframes confirmed-source {
+  from {
+    opacity: 0.6;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes selection-change {
+  from {
+    opacity: 0.7;
+    transform: translateY(3px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes selection-mark {
+  0% {
+    transform: scale(0.8);
+  }
+  65% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+@keyframes build-enter {
+  from {
+    transform: translateY(10px);
+    opacity: 0.65;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+@keyframes build-backdrop {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes record-flow {
+  0%,
+  100% {
+    opacity: 0.25;
+    transform: translateX(-8px);
+  }
+  50% {
+    opacity: 1;
+    transform: translateX(8px);
+  }
+}
+@keyframes chart-form {
+  0%,
+  100% {
+    transform: scaleY(0.76);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+@keyframes build-check {
+  from {
+    opacity: 0;
+    transform: scale(0.75);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+@keyframes stage-finish {
+  from {
+    transform: scale(0.85);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+@keyframes stage-pulse {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+@media (max-width: 620px) {
+  .upload-glyph {
+    height: 86px;
+    width: 86px;
+  }
+  .file-read-feedback {
+    max-width: 250px;
+  }
+  .build-feedback {
+    padding: 19px 20px 20px;
+    width: calc(100vw - 24px);
+    max-height: 92svh;
+  }
+  .build-feedback > h2 {
+    font-size: 28px;
+  }
+  .build-description {
+    font-size: 13px;
+    min-height: 46px;
+  }
+  .build-illustration {
+    margin: 8px auto;
+    max-width: 330px;
+  }
+  .build-stages {
+    gap: 11px 12px;
+  }
+  .build-stages > li {
+    font-size: 11px;
+    gap: 6px;
+  }
+  .stage-marker {
+    height: 19px;
+    width: 19px;
+    font-size: 8px;
+  }
+  .build-footer {
+    font-size: 10px;
+    line-height: 1.7;
+    gap: 12px;
+  }
+  .build-toolbar {
+    font-size: 11px;
+  }
+  .dropzone.upload-failed {
+    margin-top: 17px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .upload-glyph *,
+  .build-feedback,
+  .build-feedback::backdrop,
+  .build-feedback *,
+  .selection-summary,
+  .upload-success-note {
+    animation: none !important;
+    transition: none !important;
+  }
+}

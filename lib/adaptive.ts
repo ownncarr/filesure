@@ -239,7 +239,9 @@ export const fieldLabel = titleCase;
 export function analyzeAdaptive(
   input: unknown,
   selected?: string,
+  onStage?: (step: number) => void,
 ): AdaptiveReport {
+  onStage?.(0);
   const collections = discover(input);
   const collection =
     collections.find((c) => c.path === selected) ??
@@ -279,6 +281,7 @@ export function analyzeAdaptive(
   const keys = [...new Set(records.flatMap((r) => Object.keys(r.raw)))];
   if (keys.length > 250)
     throw new Error("A collection can contain at most 250 flattened fields.");
+  onStage?.(1);
   const fields: Profile[] = keys.map((key) => {
     const values = records.map((r) => r.raw[key]),
       present = values.filter((v) => !blank(v)),
@@ -335,6 +338,7 @@ export function analyzeAdaptive(
       f.kind === "number" && !/(^|[._])(year|revision|version)$/.test(f.key),
   );
   const unitKeys = keys.filter((k) => /(^|[._])(unit|units|currency)$/.test(k));
+  onStage?.(2);
   for (const r of records) {
     for (const f of fields) {
       const v = r.raw[f.key];
@@ -687,6 +691,7 @@ export function analyzeAdaptive(
       }
     }
   }
+  onStage?.(3);
   const company =
     collection.path === "$.filings" &&
     isObject(input) &&
@@ -890,6 +895,7 @@ export function analyzeAdaptive(
         });
       }
   }
+  onStage?.(4);
   const timeFields = fields
     .filter((f) => f.kind === "date" || f.kind === "year")
     .sort((a, b) => {
@@ -912,6 +918,7 @@ export function analyzeAdaptive(
     (a, b) =>
       (a.time ?? "9999").localeCompare(b.time ?? "9999") || a.source - b.source,
   );
+  onStage?.(5);
   // Statistical diagnostics act on comparable, active observations only. An outlier is not proof of error.
   for (const f of metrics) {
     const active = records.filter(
@@ -981,9 +988,11 @@ export function analyzeAdaptive(
       outcome: "gap",
       caution: true,
     });
+  onStage?.(6);
   for (const a of actions.filter((a) => a.caution))
     for (const r of records)
       if (a.rows.includes(r.source)) r.cautions.push(a.id);
+  onStage?.(7);
   const metadata: Row = isObject(input)
     ? Object.fromEntries(
         Object.entries(input).filter(
