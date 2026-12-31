@@ -179,4 +179,4 @@ npm run build
 npm run test:e2e
 ```
 
-The local preview was last inspected at `http://localhost:3000/source`; a server may need to be restarted in a new session. No new implementation request remained outstanding after the animation work. The current request was to save this conversation summary in the existing `ai chats ` folder, whose actual directory name includes a trailing space.
+The local preview was last inspected at `http://localhost:3000/source`; a server may need to be restarted in a new session. No new implementation request remained outstanding after the animation work. This summary was originally saved in a folder with a trailing space. Following the submission feedback, its location was corrected to `ai-chats/2026-12-31-filesure-chat-summary.chat-export.md` so the repository uses the exact `ai-chats` directory name and a `.chat-export.md` filename.

@@ -1,5 +1,9 @@
 # Filesure
 
+## AI conversation
+
+The project conversation summary is saved as Markdown in [`ai-chats/2026-12-31-filesure-chat-summary.chat-export.md`](ai-chats/2026-12-31-filesure-chat-summary.chat-export.md).
+
 An adaptive JSON analysis dashboard built with Next.js, React, TypeScript, Tailwind CSS, and Recharts. It discovers record collections, infers types, treats inconsistencies, computes statistical diagnostics, and presents an annotated visual story. No sidebar, API keys, external model, database, or upload server. Imported data stays in the browser.
 
 ## Run
